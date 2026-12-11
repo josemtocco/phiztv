@@ -1,0 +1,20 @@
+[
+  {
+    "cenario": "normal",
+    "aprovado": true,
+    "contador_final": 1,
+    "log": "main\n[main f46d68b] Atualização PhizTV: catálogo, reprodução e estado\n 1 file changed, 1 insertion(+), 1 deletion(-)\nTentativa de sincronização 1/4\nLista e estado sincronizados com sucesso.\n"
+  },
+  {
+    "cenario": "mudanca_fora_data",
+    "aprovado": true,
+    "contador_final": 1,
+    "log": "main\n[main 3222fbb] Atualização PhizTV: catálogo, reprodução e estado\n 1 file changed, 1 insertion(+), 1 deletion(-)\nTentativa de sincronização 1/4\nMudanças externas ao estado: integrando o histórico.\nLista e estado sincronizados com sucesso.\n"
+  },
+  {
+    "cenario": "estado_remoto_novo",
+    "aprovado": true,
+    "contador_final": 5,
+    "log": "main\n[main 3c4d0d6] Atualização PhizTV: catálogo, reprodução e estado\n 1 file changed, 1 insertion(+), 1 deletion(-)\nTentativa de sincronização 1/4\nEstado remoto atualizado: refazendo coleta sobre o estado mais recente.\nHEAD is now at 80efe53 Mudanca concorrente\n[main 372ed42] Atualização PhizTV: catálogo, reprodução e estado\n 1 file changed, 1 insertion(+), 1 deletion(-)\nLista e estado sincronizados com sucesso.\n"
+  }
+]
