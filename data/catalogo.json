@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-11T13:28:57.669353+00:00",
+  "coletado_em": "2026-12-11T14:05:44.762866+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 56,
+        "subscribers": 57,
         "videos": 1
       },
       "isPremium": false,
@@ -106204,7 +106204,7 @@
         "likes": 265,
         "dislikes": 1,
         "subscribers": 108,
-        "views": 6956,
+        "views": 6957,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1433
