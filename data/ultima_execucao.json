@@ -1,0 +1,1027 @@
+{
+  "data": "2026-12-11T12:49:45.333495+00:00",
+  "coleta_completa": true,
+  "protecao_apagao": false,
+  "totais": {
+    "inconclusivo": 3,
+    "tocando": 13
+  },
+  "canais_catalogados": 47,
+  "conteudos_catalogados": 1299,
+  "transmissoes_ativas_catalogadas": 16,
+  "removidos": [],
+  "testes": [
+    {
+      "id": "MbN6LYJjGg",
+      "name": "High Speed TV",
+      "logo": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+      "video_id": "7Kj5DGn6a1",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/7Kj5DGn6a1",
+      "attempts": [],
+      "url": "",
+      "status": "inconclusivo",
+      "erro": "Bloqueio geográfico informado pela fonte; não contornar"
+    },
+    {
+      "id": "N516NlNkgM",
+      "name": "Rede Mais Família",
+      "logo": "https://assets.phiztv.com/api-assets/522f60cf-ea7d-4998-aefb-f811b6d3fb29.png",
+      "video_id": "eM61w9wkmB",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/eM61w9wkmB",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/fb1145ca-4a97-45b1-b752-f8f728b7cced/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 2.38,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/fb1145ca-4a97-45b1-b752-f8f728b7cced/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "YPap8xgpmW",
+      "name": "Euro News",
+      "logo": "https://assets.phiztv.com/api-assets/c409b4cb-fd74-4077-a973-527332ce196d.png",
+      "video_id": "JOj0Omm6X4",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/JOj0Omm6X4",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8",
+          "status": "inativo",
+          "frames": 0,
+          "returncode": 1,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.29,
+          "codecs": [],
+          "erro": "https://77cdn-global.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8: Server returned 404 Not Found\n"
+        },
+        {
+          "url": "https://77cdn.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8",
+          "status": "inconclusivo",
+          "frames": 0,
+          "returncode": 1,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.19,
+          "codecs": [],
+          "erro": "https://77cdn.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8",
+      "status": "inconclusivo"
+    },
+    {
+      "id": "G156VvG6Yq",
+      "name": "Bora Filmes",
+      "logo": "https://assets.phiztv.com/api-assets/3bb92085-0e4a-4365-b501-39566c91523d.png",
+      "video_id": "vG63dXvjg0",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/vG63dXvjg0",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 2.3,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "2D5jW3VjMZ",
+      "name": "Play TV",
+      "logo": "https://assets.phiztv.com/api-assets/99946a50-2f9f-4b08-86e7-d44ad0313874.png",
+      "video_id": "dYkrBEJkZD",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/dYkrBEJkZD",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8",
+          "status": "inativo",
+          "frames": 0,
+          "returncode": 1,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.2,
+          "codecs": [],
+          "erro": "https://77cdn-global.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8: Server returned 404 Not Found\n"
+        },
+        {
+          "url": "https://77cdn.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8",
+          "status": "inconclusivo",
+          "frames": 0,
+          "returncode": 1,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.2,
+          "codecs": [],
+          "erro": "https://77cdn.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8",
+      "status": "inconclusivo"
+    },
+    {
+      "id": "2n1kyPAj90",
+      "name": "Travel Plus",
+      "logo": "https://assets.phiztv.com/api-assets/d9b1cfba-ea0c-40e4-8966-26964dc96698.png",
+      "video_id": "yXjYP1D6JD",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/yXjYP1D6JD",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.81,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "EQz6oy3kqx",
+      "name": "Entretendo",
+      "logo": "https://assets.phiztv.com/api-assets/78e802c2-c15d-4a69-aee2-924e0b236a64.png",
+      "video_id": "eM61wX4kmB",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/eM61wX4kmB",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
+          "status": "tocando",
+          "frames": 240,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 2.49,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "xQAkdL2kd8",
+      "name": "So Policial",
+      "logo": "https://assets.phiztv.com/api-assets/4855b02d-f559-4aa4-b875-75e76983d155.png",
+      "video_id": "QAkd3KAjd8",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/QAkd3KAjd8",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
+          "status": "tocando",
+          "frames": 108,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.82,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "YPap8xGpmW",
+      "name": "National Sports Channel",
+      "logo": "https://assets.phiztv.com/api-assets/96ce05e4-fdea-4df7-af57-f4b72352a370.png",
+      "video_id": "Mg6wM3aky1",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/Mg6wM3aky1",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
+          "status": "tocando",
+          "frames": 240,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.69,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "xdYkrNKkZD",
+      "name": "So Western",
+      "logo": "https://assets.phiztv.com/api-assets/850ed1c8-fee0-4886-837e-0f58d22bf55b.png",
+      "video_id": "ra6lJBEkgL",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/ra6lJBEkgL",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 2.05,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "xaZjMvOkVL",
+      "name": "Leo Lully",
+      "logo": "https://assets.phiztv.com/api-assets/a79ee5e6-8e34-4f04-b2da-2d8d65d7d7b9.png",
+      "video_id": "Oepx3EdkyP",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/Oepx3EdkyP",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
+          "status": "tocando",
+          "frames": 240,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.56,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "9aNk7xXp2Q",
+      "name": "Veja +",
+      "logo": "https://assets.phiztv.com/api-assets/bb589d7c-281c-4e7f-92a7-c3147d8850cf.png",
+      "video_id": "gr6bbLx6Xz",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/gr6bbLx6Xz",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/b8890c29-17a2-4f58-8c24-445b5ba83854/index.m3u8",
+          "status": "tocando",
+          "frames": 199,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.79,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/b8890c29-17a2-4f58-8c24-445b5ba83854/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "XeM61nxjmB",
+      "name": "So Movies",
+      "logo": "https://assets.phiztv.com/api-assets/acf947b0-4f9f-4ff5-8599-f16deb78fe41.png",
+      "video_id": "WPkzVOBkYm",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/WPkzVOBkYm",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8",
+          "status": "tocando",
+          "frames": 240,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.62,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "1gr6bMRpXz",
+      "name": "Canal Rural",
+      "logo": "https://assets.phiztv.com/api-assets/ac15f169-53d4-4328-9b5f-7d8c0e13c061.png",
+      "video_id": "XeM61aM6mB",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/XeM61aM6mB",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
+          "status": "tocando",
+          "frames": 244,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.68,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "xdYkr7JpZD",
+      "name": "BR IN TV",
+      "logo": "https://assets.phiztv.com/api-assets/e7e74c11-0804-496e-bcf1-61bbe67e84cd.jpg",
+      "video_id": "xQAkdoJjd8",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/xQAkdoJjd8",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.7,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "xaZjMGGpVL",
+      "name": "Canal do Criador",
+      "logo": "https://assets.phiztv.com/api-assets/9f378433-3281-4a60-a1a3-3b56da6e79fa.png",
+      "video_id": "2D5jWa9pMZ",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/2D5jWa9pMZ",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
+          "status": "tocando",
+          "frames": 479,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 1.86,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
+      "status": "tocando"
+    }
+  ],
+  "observacao": "Decodificação por amostra; não comprova estabilidade prolongada nem reprodução na TV do usuário."
+}

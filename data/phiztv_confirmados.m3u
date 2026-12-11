@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTSIZE:medium
+#EXTINF:-1 tvg-id="G156VvG6Yq" tvg-name="Bora Filmes" tvg-logo="https://assets.phiztv.com/api-assets/3bb92085-0e4a-4365-b501-39566c91523d.png" group-title="Ao vivo",Bora Filmes
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8
+#EXTINF:-1 tvg-id="xdYkr7JpZD" tvg-name="BR IN TV" tvg-logo="https://assets.phiztv.com/api-assets/e7e74c11-0804-496e-bcf1-61bbe67e84cd.jpg" group-title="Ao vivo",BR IN TV
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8
+#EXTINF:-1 tvg-id="xaZjMGGpVL" tvg-name="Canal do Criador" tvg-logo="https://assets.phiztv.com/api-assets/9f378433-3281-4a60-a1a3-3b56da6e79fa.png" group-title="Ao vivo",Canal do Criador
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8
+#EXTINF:-1 tvg-id="1gr6bMRpXz" tvg-name="Canal Rural" tvg-logo="https://assets.phiztv.com/api-assets/ac15f169-53d4-4328-9b5f-7d8c0e13c061.png" group-title="Ao vivo",Canal Rural
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8
+#EXTINF:-1 tvg-id="EQz6oy3kqx" tvg-name="Entretendo" tvg-logo="https://assets.phiztv.com/api-assets/78e802c2-c15d-4a69-aee2-924e0b236a64.png" group-title="Ao vivo",Entretendo
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8
+#EXTINF:-1 tvg-id="xaZjMvOkVL" tvg-name="Leo Lully" tvg-logo="https://assets.phiztv.com/api-assets/a79ee5e6-8e34-4f04-b2da-2d8d65d7d7b9.png" group-title="Ao vivo",Leo Lully
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8
+#EXTINF:-1 tvg-id="YPap8xGpmW" tvg-name="National Sports Channel" tvg-logo="https://assets.phiztv.com/api-assets/96ce05e4-fdea-4df7-af57-f4b72352a370.png" group-title="Ao vivo",National Sports Channel
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8
+#EXTINF:-1 tvg-id="N516NlNkgM" tvg-name="Rede Mais Família" tvg-logo="https://assets.phiztv.com/api-assets/522f60cf-ea7d-4998-aefb-f811b6d3fb29.png" group-title="Ao vivo",Rede Mais Família
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/fb1145ca-4a97-45b1-b752-f8f728b7cced/index.m3u8
+#EXTINF:-1 tvg-id="XeM61nxjmB" tvg-name="So Movies" tvg-logo="https://assets.phiztv.com/api-assets/acf947b0-4f9f-4ff5-8599-f16deb78fe41.png" group-title="Ao vivo",So Movies
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8
+#EXTINF:-1 tvg-id="xQAkdL2kd8" tvg-name="So Policial" tvg-logo="https://assets.phiztv.com/api-assets/4855b02d-f559-4aa4-b875-75e76983d155.png" group-title="Ao vivo",So Policial
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8
+#EXTINF:-1 tvg-id="xdYkrNKkZD" tvg-name="So Western" tvg-logo="https://assets.phiztv.com/api-assets/850ed1c8-fee0-4886-837e-0f58d22bf55b.png" group-title="Ao vivo",So Western
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8
+#EXTINF:-1 tvg-id="2n1kyPAj90" tvg-name="Travel Plus" tvg-logo="https://assets.phiztv.com/api-assets/d9b1cfba-ea0c-40e4-8966-26964dc96698.png" group-title="Ao vivo",Travel Plus
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8
+#EXTINF:-1 tvg-id="9aNk7xXp2Q" tvg-name="Veja +" tvg-logo="https://assets.phiztv.com/api-assets/bb589d7c-281c-4e7f-92a7-c3147d8850cf.png" group-title="Ao vivo",Veja +
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/b8890c29-17a2-4f58-8c24-445b5ba83854/index.m3u8
