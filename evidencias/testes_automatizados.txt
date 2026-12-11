@@ -1,0 +1,21 @@
+test_alternativas_sem_duplicacao (test_projeto.ColetaTests.test_alternativas_sem_duplicacao) ... ok
+test_categoria_de_evento_original (test_projeto.ColetaTests.test_categoria_de_evento_original) ... ok
+test_drm_excluido (test_projeto.ColetaTests.test_drm_excluido) ... ok
+test_lote_curto_nao_interrompe (test_projeto.ColetaTests.test_lote_curto_nao_interrompe) ... ok
+test_repeticao_faz_falhar (test_projeto.ColetaTests.test_repeticao_faz_falhar) ... ok
+test_sem_categoria_nao_inventa_genero (test_projeto.ColetaTests.test_sem_categoria_nao_inventa_genero) ... ok
+test_total_incompleto_faz_falhar (test_projeto.ColetaTests.test_total_incompleto_faz_falhar) ... ok
+test_apagao_preserva_tudo (test_projeto.EstadoTests.test_apagao_preserva_tudo) ... ok
+test_ativo_zera_falhas (test_projeto.EstadoTests.test_ativo_zera_falhas) ... ok
+test_catalogo_incompleto_preserva_tudo (test_projeto.EstadoTests.test_catalogo_incompleto_preserva_tudo) ... ok
+test_inconclusivo_nao_apaga_nem_troca_url (test_projeto.EstadoTests.test_inconclusivo_nao_apaga_nem_troca_url) ... ok
+test_nome_categoria_e_utf8 (test_projeto.EstadoTests.test_nome_categoria_e_utf8) ... ok
+test_novo_ativo_acrescentado (test_projeto.EstadoTests.test_novo_ativo_acrescentado) ... ok
+test_novo_inconclusivo_com_url_mantido (test_projeto.EstadoTests.test_novo_inconclusivo_com_url_mantido) ... ok
+test_reexecucao_identica_nao_duplica_falha (test_projeto.EstadoTests.test_reexecucao_identica_nao_duplica_falha) ... ok
+test_remover_apenas_na_sexta_falha (test_projeto.EstadoTests.test_remover_apenas_na_sexta_falha) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.002s
+
+OK

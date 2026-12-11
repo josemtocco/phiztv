@@ -1,0 +1,298 @@
+[
+  {
+    "id": "MbN6LYJjGg",
+    "name": "High Speed TV",
+    "video_id": "7Kj5DGn6a1",
+    "attempts": [
+      {
+        "url": "https://cdn.phiztv.com/live/c2bcb72e-b2e1-4933-9b42-6b4520534741/index.m3u8",
+        "ok": false,
+        "frames": 0,
+        "returncode": 1,
+        "seconds": 0.54,
+        "error": "https://cdn.phiztv.com/live/c2bcb72e-b2e1-4933-9b42-6b4520534741/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+      },
+      {
+        "url": "https://77cdn.phiztv.com/live/c2bcb72e-b2e1-4933-9b42-6b4520534741/index.m3u8",
+        "ok": false,
+        "frames": 0,
+        "returncode": 1,
+        "seconds": 0.18,
+        "error": "https://77cdn.phiztv.com/live/c2bcb72e-b2e1-4933-9b42-6b4520534741/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+      }
+    ],
+    "status": "inconclusivo",
+    "url": "https://cdn.phiztv.com/live/c2bcb72e-b2e1-4933-9b42-6b4520534741/index.m3u8"
+  },
+  {
+    "id": "N516NlNkgM",
+    "name": "Rede Mais Família",
+    "video_id": "eM61w9wkmB",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/fb1145ca-4a97-45b1-b752-f8f728b7cced/index.m3u8",
+        "ok": true,
+        "frames": 240,
+        "returncode": 0,
+        "seconds": 4.46,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/fb1145ca-4a97-45b1-b752-f8f728b7cced/index.m3u8"
+  },
+  {
+    "id": "YPap8xgpmW",
+    "name": "Euro News",
+    "video_id": "JOj0Omm6X4",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8",
+        "ok": false,
+        "frames": 0,
+        "returncode": 1,
+        "seconds": 0.35,
+        "error": "https://77cdn-global.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8: Server returned 404 Not Found\n"
+      },
+      {
+        "url": "https://77cdn.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8",
+        "ok": false,
+        "frames": 0,
+        "returncode": 1,
+        "seconds": 0.22,
+        "error": "https://77cdn.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+      }
+    ],
+    "status": "inconclusivo",
+    "url": "https://77cdn-global.phiztv.com/live/d02ce89c-cc8e-4e43-b03b-d137e12f8119/index.m3u8"
+  },
+  {
+    "id": "G156VvG6Yq",
+    "name": "Bora Filmes",
+    "video_id": "vG63dXvjg0",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
+        "ok": true,
+        "frames": 240,
+        "returncode": 0,
+        "seconds": 2.84,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8"
+  },
+  {
+    "id": "2D5jW3VjMZ",
+    "name": "Play TV",
+    "video_id": "dYkrBEJkZD",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8",
+        "ok": false,
+        "frames": 0,
+        "returncode": 1,
+        "seconds": 0.35,
+        "error": "https://77cdn-global.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8: Server returned 404 Not Found\n"
+      },
+      {
+        "url": "https://77cdn.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8",
+        "ok": false,
+        "frames": 0,
+        "returncode": 1,
+        "seconds": 0.3,
+        "error": "https://77cdn.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+      }
+    ],
+    "status": "inconclusivo",
+    "url": "https://77cdn-global.phiztv.com/live/6362979d-5c51-4f61-abff-525b44a29531/index.m3u8"
+  },
+  {
+    "id": "2n1kyPAj90",
+    "name": "Travel Plus",
+    "video_id": "yXjYP1D6JD",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
+        "ok": true,
+        "frames": 239,
+        "returncode": 0,
+        "seconds": 2.89,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8"
+  },
+  {
+    "id": "EQz6oy3kqx",
+    "name": "Entretendo",
+    "video_id": "eM61wX4kmB",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
+        "ok": true,
+        "frames": 239,
+        "returncode": 0,
+        "seconds": 2.62,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8"
+  },
+  {
+    "id": "xQAkdL2kd8",
+    "name": "So Policial",
+    "video_id": "QAkd3KAjd8",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
+        "ok": true,
+        "frames": 239,
+        "returncode": 0,
+        "seconds": 2.63,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8"
+  },
+  {
+    "id": "YPap8xGpmW",
+    "name": "National Sports Channel",
+    "video_id": "Mg6wM3aky1",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
+        "ok": true,
+        "frames": 239,
+        "returncode": 0,
+        "seconds": 2.73,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8"
+  },
+  {
+    "id": "xdYkrNKkZD",
+    "name": "So Western",
+    "video_id": "ra6lJBEkgL",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
+        "ok": true,
+        "frames": 239,
+        "returncode": 0,
+        "seconds": 2.78,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8"
+  },
+  {
+    "id": "xaZjMvOkVL",
+    "name": "Leo Lully",
+    "video_id": "Oepx3EdkyP",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
+        "ok": true,
+        "frames": 240,
+        "returncode": 0,
+        "seconds": 3.0,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8"
+  },
+  {
+    "id": "9aNk7xXp2Q",
+    "name": "Veja +",
+    "video_id": "gr6bbLx6Xz",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/b8890c29-17a2-4f58-8c24-445b5ba83854/index.m3u8",
+        "ok": true,
+        "frames": 199,
+        "returncode": 0,
+        "seconds": 2.66,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/b8890c29-17a2-4f58-8c24-445b5ba83854/index.m3u8"
+  },
+  {
+    "id": "XeM61nxjmB",
+    "name": "So Movies",
+    "video_id": "WPkzVOBkYm",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8",
+        "ok": true,
+        "frames": 240,
+        "returncode": 0,
+        "seconds": 2.24,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8"
+  },
+  {
+    "id": "1gr6bMRpXz",
+    "name": "Canal Rural",
+    "video_id": "XeM61aM6mB",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
+        "ok": true,
+        "frames": 243,
+        "returncode": 0,
+        "seconds": 2.53,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8"
+  },
+  {
+    "id": "xdYkr7JpZD",
+    "name": "BR IN TV",
+    "video_id": "xQAkdoJjd8",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
+        "ok": true,
+        "frames": 239,
+        "returncode": 0,
+        "seconds": 2.52,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8"
+  },
+  {
+    "id": "xaZjMGGpVL",
+    "name": "Canal do Criador",
+    "video_id": "2D5jWa9pMZ",
+    "attempts": [
+      {
+        "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
+        "ok": true,
+        "frames": 478,
+        "returncode": 0,
+        "seconds": 2.2,
+        "error": ""
+      }
+    ],
+    "status": "tocando",
+    "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8"
+  }
+]
