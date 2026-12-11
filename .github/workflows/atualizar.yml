@@ -1,1 +1,65 @@
-
+name: Atualizar PhizTV (6 horas)
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: phiztv-atualizacao
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r requirements.txt
+      - name: Testes de funcionamento
+        run: python -m unittest discover -s tests -v
+      - name: Coletar e testar todos os canais ao vivo
+        run: python gerar_m3u.py --saida data --workers 4 --segundos 8
+      - name: Salvar lista e estado persistente
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Atualização PhizTV: catálogo, reprodução e estado'
+            git push origin HEAD:${{ github.ref_name }}
+          fi
+      - name: Guardar relatório mesmo se a publicação falhar
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phiztv-${{ github.run_id }}
+          path: data/
+          retention-days: 14
+      - name: Preparar publicação
+        uses: actions/configure-pages@v5
+      - name: Enviar arquivos para Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: data
+  publicar:
+    needs: atualizar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar listas
+        id: deployment
+        uses: actions/deploy-pages@v4
