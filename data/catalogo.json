@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-12T09:31:12.021974+00:00",
+  "coletado_em": "2026-12-13T04:22:50.875922+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 16,
-        "videos": 129
+        "videos": 123
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -46,7 +46,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 22,
+        "subscribers": 23,
         "videos": 224
       },
       "isPremium": false,
@@ -244,7 +244,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 21,
+        "subscribers": 22,
         "videos": 1
       },
       "isPremium": false,
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 57,
+        "subscribers": 58,
         "videos": 1
       },
       "isPremium": false,
@@ -344,7 +344,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 34,
-        "videos": 1
+        "videos": 0
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1555,6 +1555,70 @@
   ],
   "videos": [
     {
+      "id": "516NKlBjgM",
+      "handle": "area-de-box-stock-car-turismo-nacional-stock-light-e-formula-4-brasil-ao-vivo",
+      "name": "🔧 ÁREA DE BOX | Stock Car, Turismo Nacional, Stock Light e Fórmula 4 Brasil | Ao Vivo",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🔧 ÁREA DE BOX | Stock Car, Turismo Nacional, Stock Light e Fórmula 4 Brasil | Ao Vivo\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🔧 ÁREA DE BOX | Stock Car, Turismo Nacional, Stock Light e Fórmula 4 Brasil | Ao Vivo\n\n"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/f7117790-ce1d-44d3-b0ab-e05ba2e7a162.jpg",
+      "link": "/watch/516NKlBjgM",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-11T22:51:14.809266",
+      "scheduledAt": "2026-12-12T00:03:23.762809",
+      "liveStartDate": "2026-12-12T00:03:23.762812",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "7Kj5DGn6a1",
       "handle": "rogerinho-santos-neto-piloto-high-speed-cast-ao-vivo",
       "name": "🎙️ ROGERINHO SANTOS NETO | Piloto | HIGH SPEED CAST | AO VIVO",
@@ -2496,7 +2560,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 3,
+        "views": 6,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -7056,7 +7120,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 34,
+        "views": 35,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7248,7 +7312,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 39,
+        "views": 40,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7396,7 +7460,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10534,
+        "views": 10540,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -7464,7 +7528,7 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 277,
+        "views": 278,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 24
@@ -8131,7 +8195,7 @@
         "likes": 107,
         "dislikes": 0,
         "subscribers": 8,
-        "views": 3948,
+        "views": 3949,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 385
@@ -9153,7 +9217,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2726,
+        "views": 2734,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -13960,7 +14024,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13363,
+        "views": 13364,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -28257,7 +28321,7 @@
         "likes": 229,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13005,
+        "views": 13006,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -30866,7 +30930,7 @@
         "likes": 220,
         "dislikes": 1,
         "subscribers": 15,
-        "views": 10330,
+        "views": 10332,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1553
@@ -32130,7 +32194,7 @@
         "likes": 7,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 101,
+        "views": 103,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 47
@@ -65864,7 +65928,7 @@
         "likes": 143,
         "dislikes": 0,
         "subscribers": 24,
-        "views": 3606,
+        "views": 3607,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 278
@@ -66678,10 +66742,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 75,
+        "likes": 76,
         "dislikes": 0,
         "subscribers": 8,
-        "views": 1595,
+        "views": 1596,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 12
@@ -70699,7 +70763,7 @@
         "likes": 133,
         "dislikes": 0,
         "subscribers": 11,
-        "views": 2615,
+        "views": 2616,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 193
@@ -74337,70 +74401,6 @@
       "videoExternalId": null
     },
     {
-      "id": "JOj0Omm6X4",
-      "handle": "transmissao-ao-vivo-da-euro-news",
-      "name": "Transmissão ao vivo da Euro News",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Euro News",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Euro News"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e4d7ca09-2e2c-4235-a6cb-4bae482c0d6f.png",
-      "link": "/watch/JOj0Omm6X4",
-      "views": 0,
-      "channel": {
-        "id": "YPap8xgpmW",
-        "name": "Euro News",
-        "handle": "euronews6818",
-        "image": "https://assets.phiztv.com/api-assets/c409b4cb-fd74-4077-a973-527332ce196d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:50:22.627575",
-      "scheduledAt": "2026-05-04T18:12:00",
-      "liveStartDate": "2026-05-04T16:12:05.391153",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 5,
-        "dislikes": 2,
-        "subscribers": 0,
-        "views": 138,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 2
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "vG63dXvjg0",
       "handle": "transmissao-ao-vivo-da-bora-filmes",
       "name": "Transmissão ao vivo da Bora Filmes",
@@ -74450,70 +74450,6 @@
         "realtimeViewers": 1,
         "comments": 0,
         "messages": 58
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "dYkrBEJkZD",
-      "handle": "transmissao-ao-vivo-da-play-tv",
-      "name": "Transmissão ao vivo da Play TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Play TV",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Play TV"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/4cce935c-34ed-415b-8c88-1b2cf2c56d6b.png",
-      "link": "/watch/dYkrBEJkZD",
-      "views": 0,
-      "channel": {
-        "id": "2D5jW3VjMZ",
-        "name": "Play TV",
-        "handle": "playtv5635",
-        "image": "https://assets.phiztv.com/api-assets/99946a50-2f9f-4b08-86e7-d44ad0313874.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:52:20.812307",
-      "scheduledAt": "2026-05-04T16:33:44.824858",
-      "liveStartDate": "2026-05-04T16:33:44.824859",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 16,
-        "dislikes": 2,
-        "subscribers": 0,
-        "views": 406,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 143
       },
       "user": null,
       "isPremium": false,
@@ -74638,7 +74574,7 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 256,
+        "views": 259,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 43
@@ -74766,7 +74702,7 @@
         "likes": 9,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 497,
+        "views": 501,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 12
@@ -74958,7 +74894,7 @@
         "likes": 13,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 557,
+        "views": 558,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 23
@@ -75019,10 +74955,10 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 15,
+        "likes": 16,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 767,
+        "views": 773,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 159
@@ -76894,7 +76830,7 @@
         "likes": 158,
         "dislikes": 1,
         "subscribers": 21,
-        "views": 3171,
+        "views": 3172,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 340
@@ -86500,7 +86436,7 @@
         "likes": 158,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 2804,
+        "views": 2805,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 269
@@ -94004,10 +93940,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 206,
+        "likes": 207,
         "dislikes": 2,
         "subscribers": 23,
-        "views": 4406,
+        "views": 4407,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 305
@@ -97043,7 +96979,7 @@
         "likes": 24,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1051,
+        "views": 1052,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 59
@@ -97107,8 +97043,8 @@
         "likes": 31,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2348,
-        "realtimeViewers": 0,
+        "views": 2352,
+        "realtimeViewers": 3,
         "comments": 0,
         "messages": 113
       },
@@ -97171,7 +97107,7 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 889,
+        "views": 891,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 62
@@ -104734,7 +104670,7 @@
         "likes": 496,
         "dislikes": 4,
         "subscribers": 192,
-        "views": 21958,
+        "views": 21959,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 2223
@@ -105532,7 +105468,7 @@
         "likes": 303,
         "dislikes": 0,
         "subscribers": 121,
-        "views": 8026,
+        "views": 8027,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 1291
@@ -107779,7 +107715,7 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 316,
+        "likes": 317,
         "dislikes": 1,
         "subscribers": 124,
         "views": 8717,
@@ -112063,74 +111999,6 @@
       "videoExternalId": null
     },
     {
-      "id": "G156VZ16Yq",
-      "handle": null,
-      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "05:43:20",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
-      "link": "/watch/G156VZ16Yq",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-14T10:32:40.313298",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:17.914553",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 16,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 2,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 147
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "9aNk7oNk2Q",
       "handle": null,
       "name": "🔴B - Dia 2: Finais Open Qualifiers",
@@ -112184,6 +112052,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 4
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "G156VZ16Yq",
+      "handle": null,
+      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "05:43:20",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
+      "link": "/watch/G156VZ16Yq",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-14T10:32:40.313298",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:17.914553",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 16,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 2,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 147
       },
       "user": null,
       "isPremium": false,
@@ -113173,70 +113109,6 @@
       "videoExternalId": null
     },
     {
-      "id": "q06ZK9BjvZ",
-      "handle": "1-leilao-nelore-raca",
-      "name": "1º Leilão Nelore Raça",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7d4d02f2-d14e-4f43-93e4-23bf9609fb9b.jpg",
-      "link": "/watch/q06ZK9BjvZ",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T12:08:47.989722",
-      "scheduledAt": "2026-12-14T22:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "94pe3xDjga",
       "handle": "87-remate-gado-de-qualidade",
       "name": "87º Remate Gado De Qualidade",
@@ -113273,6 +113145,70 @@
       },
       "event": null,
       "createdAt": "2026-12-10T12:09:52.342002",
+      "scheduledAt": "2026-12-14T22:00:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "q06ZK9BjvZ",
+      "handle": "1-leilao-nelore-raca",
+      "name": "1º Leilão Nelore Raça",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7d4d02f2-d14e-4f43-93e4-23bf9609fb9b.jpg",
+      "link": "/watch/q06ZK9BjvZ",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-10T12:08:47.989722",
       "scheduledAt": "2026-12-14T22:00:00",
       "liveStartDate": null,
       "type": 1,
@@ -113429,70 +113365,6 @@
       "videoExternalId": null
     },
     {
-      "id": "q5pGQ07jnR",
-      "handle": "leilao-pintado-fest-2026-2",
-      "name": "Leilão Pintado Fest 2026",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/b629eadb-671d-4eb9-ab9e-76dfb9b11af7.jpg",
-      "link": "/watch/q5pGQ07jnR",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T11:51:15.0949",
-      "scheduledAt": "2026-12-13T13:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "ObpXxbNp7V",
       "handle": "ii-leilao-virtual-conexao-genetica",
       "name": "II Leilão Virtual Conexão Genética",
@@ -113557,72 +113429,8 @@
       "videoExternalId": null
     },
     {
-      "id": "bN6LJ9JkGg",
-      "handle": "leilao-salsalito-tarija-experience-sunset",
-      "name": "Leilão Salsalito Tarija Experience Sunset",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/f190b0a6-5617-4318-a0cb-a9c0fa98eeec.jpg",
-      "link": "/watch/bN6LJ9JkGg",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T11:44:53.850319",
-      "scheduledAt": "2026-12-12T16:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "aNk7G0ok2Q",
-      "handle": "leilao-pintado-fest-2026-1",
+      "id": "q5pGQ07jnR",
+      "handle": "leilao-pintado-fest-2026-2",
       "name": "Leilão Pintado Fest 2026",
       "description": {
         "blocks": [
@@ -113639,8 +113447,8 @@
         ]
       },
       "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/ff674b03-28ff-47b1-a7c6-f4062a002a87.jpg",
-      "link": "/watch/aNk7G0ok2Q",
+      "thumbnail": "https://assets.phiztv.com/api-assets/b629eadb-671d-4eb9-ab9e-76dfb9b11af7.jpg",
+      "link": "/watch/q5pGQ07jnR",
       "views": 0,
       "channel": {
         "id": "xQAkdxxkd8",
@@ -113656,392 +113464,8 @@
         }
       },
       "event": null,
-      "createdAt": "2026-12-10T11:43:37.949462",
-      "scheduledAt": "2026-12-12T13:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "156Ve3OpYq",
-      "handle": "programa-pampa-e-gente-9",
-      "name": "Programa Pampa e Gente",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural.",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural."
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/d24c7133-92bb-4721-8673-d0fbf2ee7a46.jpg",
-      "link": "/watch/156Ve3OpYq",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T11:42:05.645882",
-      "scheduledAt": "2026-12-12T13:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "Qz6oPgojqx",
-      "handle": "78-leilao-a-pecuaria-nao-para",
-      "name": "78º Leilão a Pecuária Não Para",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/514836c7-cbb5-4c7a-af90-6270be2d300a.jpg",
-      "link": "/watch/Qz6oPgojqx",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T11:41:02.367073",
-      "scheduledAt": "2026-12-12T13:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "D5jWKo4jMZ",
-      "handle": "leilao-virtual-arte-e-tradicao-2-edicao",
-      "name": "Leilão Virtual Arte e Tradição – 2º Edição",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/48f1885b-817f-4360-ac6d-fd01cb1e536e.jpg",
-      "link": "/watch/D5jWKo4jMZ",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-07T14:36:17.46964",
-      "scheduledAt": "2026-12-11T23:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "PVkmGgE6aW",
-      "handle": "leilao-pintado-fest-2026",
-      "name": "Leilão Pintado Fest 2026",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e90992ce-3ae8-493e-a822-2f62f0233c04.jpg",
-      "link": "/watch/PVkmGgE6aW",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-07T14:37:20.311583",
-      "scheduledAt": "2026-12-11T23:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "ZY6PqdQjwl",
-      "handle": "leilao-salsalito-tarija-experience",
-      "name": "Leilão Salsalito Tarija Experience",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/df42af00-ac64-4545-ae4c-5916038f37be.jpg",
-      "link": "/watch/ZY6PqdQjwl",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-07T14:35:20.05832",
-      "scheduledAt": "2026-12-11T18:00:08.228197",
-      "liveStartDate": "2026-12-11T18:00:08.22823",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "n1kyJyZp90",
-      "handle": "lance-na-tv-36",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/04758201-f32a-41f2-84de-a33e57ef52ed.jpg",
-      "link": "/watch/n1kyJyZp90",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-07T14:34:24.220914",
-      "scheduledAt": "2026-12-11T21:15:00",
+      "createdAt": "2026-12-10T11:51:15.0949",
+      "scheduledAt": "2026-12-13T12:00:00",
       "liveStartDate": null,
       "type": 1,
       "isShort": false,
@@ -114197,70 +113621,6 @@
       "videoExternalId": null
     },
     {
-      "id": "VZpaB7O6Nv",
-      "handle": "transmissao-ao-vivo-da-rede-metropoli",
-      "name": "Transmissão ao vivo da Rede Metropoli",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Rede Metropoli",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Rede Metropoli"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7517405c-c607-4f93-bb00-969fb70e566a.png",
-      "link": "/watch/VZpaB7O6Nv",
-      "views": 0,
-      "channel": {
-        "id": "2n1kyROp90",
-        "name": "Rede Metropoli",
-        "handle": "redemetropoli3874",
-        "image": "https://assets.phiztv.com/api-assets/ecbcf56e-8908-4537-aa21-71e2ac00b93f.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:50:37.890793",
-      "scheduledAt": "2026-05-04T13:43:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "B0jB2dvjmY",
       "handle": "transmissao-ao-vivo-da-super-geek",
       "name": "Transmissão ao vivo da Super Geek",
@@ -114304,6 +113664,70 @@
       "status": 11,
       "metrics": {
         "likes": 1,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "VZpaB7O6Nv",
+      "handle": "transmissao-ao-vivo-da-rede-metropoli",
+      "name": "Transmissão ao vivo da Rede Metropoli",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Transmissão ao vivo da Rede Metropoli",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Transmissão ao vivo da Rede Metropoli"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7517405c-c607-4f93-bb00-969fb70e566a.png",
+      "link": "/watch/VZpaB7O6Nv",
+      "views": 0,
+      "channel": {
+        "id": "2n1kyROp90",
+        "name": "Rede Metropoli",
+        "handle": "redemetropoli3874",
+        "image": "https://assets.phiztv.com/api-assets/ecbcf56e-8908-4537-aa21-71e2ac00b93f.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-05-04T08:50:37.890793",
+      "scheduledAt": "2026-05-04T13:43:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
@@ -115281,18 +114705,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1278,
+      "unicos": 1277,
       "totais_informados": [
-        1278
+        1277
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
-      "paginas_incluindo_final_vazia": 83,
-      "unicos": 1217,
+      "paginas_incluindo_final_vazia": 82,
+      "unicos": 1208,
       "totais_informados": [
-        1217
+        1208
       ]
     },
     {
@@ -115388,10 +114812,10 @@
       "filtro": {
         "channelId": "YPap8xgpmW"
       },
-      "paginas_incluindo_final_vazia": 2,
-      "unicos": 1,
+      "paginas_incluindo_final_vazia": 1,
+      "unicos": 0,
       "totais_informados": [
-        1
+        0
       ]
     },
     {
@@ -115410,10 +114834,10 @@
       "filtro": {
         "channelId": "2D5jW3VjMZ"
       },
-      "paginas_incluindo_final_vazia": 2,
-      "unicos": 1,
+      "paginas_incluindo_final_vazia": 1,
+      "unicos": 0,
       "totais_informados": [
-        1
+        0
       ]
     },
     {
@@ -115796,9 +115220,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 41,
-      "unicos": 590,
+      "unicos": 591,
       "totais_informados": [
-        590
+        591
       ]
     },
     {
