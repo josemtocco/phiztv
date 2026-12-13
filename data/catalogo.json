@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-13T04:22:50.875922+00:00",
+  "coletado_em": "2026-12-13T21:26:16.612254+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 16,
-        "videos": 123
+        "videos": 122
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 58,
+        "subscribers": 59,
         "videos": 1
       },
       "isPremium": false,
@@ -640,7 +640,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 16,
+        "subscribers": 17,
         "videos": 1
       },
       "isPremium": false,
@@ -1498,7 +1498,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 358,
+        "subscribers": 359,
         "videos": 591
       },
       "isPremium": false,
@@ -1555,6 +1555,134 @@
   ],
   "videos": [
     {
+      "id": "W46K4A7jbB",
+      "handle": "leilao-guarita",
+      "name": "Leilão Guarita",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/e6f91156-a48b-4eb3-9ab0-9edbd6db694f.jpg",
+      "link": "/watch/W46K4A7jbB",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-10T11:53:26.87911",
+      "scheduledAt": "2026-12-13T16:00:07.799191",
+      "liveStartDate": "2026-12-13T16:00:07.799193",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 1,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "q5pGQ07jnR",
+      "handle": "leilao-pintado-fest-2026-2",
+      "name": "Leilão Pintado Fest 2026",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/b629eadb-671d-4eb9-ab9e-76dfb9b11af7.jpg",
+      "link": "/watch/q5pGQ07jnR",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-10T11:51:15.0949",
+      "scheduledAt": "2026-12-13T13:51:37.989431",
+      "liveStartDate": "2026-12-13T13:51:37.989432",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 1,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "516NKlBjgM",
       "handle": "area-de-box-stock-car-turismo-nacional-stock-light-e-formula-4-brasil-ao-vivo",
       "name": "🔧 ÁREA DE BOX | Stock Car, Turismo Nacional, Stock Light e Fórmula 4 Brasil | Ao Vivo",
@@ -1572,7 +1700,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "00:59:34",
       "thumbnail": "https://assets.phiztv.com/api-assets/f7117790-ce1d-44d3-b0ab-e05ba2e7a162.jpg",
       "link": "/watch/516NKlBjgM",
       "views": 0,
@@ -1600,7 +1728,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
+        "views": 2,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -1616,7 +1744,7 @@
         "showViews": true,
         "commentsEnabled": true
       },
-      "videoExternalId": null
+      "videoExternalId": "vjsooazw"
     },
     {
       "id": "7Kj5DGn6a1",
@@ -1636,7 +1764,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:35:33",
       "thumbnail": "https://assets.phiztv.com/api-assets/0cae4392-d0e6-4f11-baa8-a9e347733df2.jpg",
       "link": "/watch/7Kj5DGn6a1",
       "views": 0,
@@ -1680,7 +1808,7 @@
         "showViews": true,
         "commentsEnabled": true
       },
-      "videoExternalId": null
+      "videoExternalId": "vjsooazx"
     },
     {
       "id": "4l6Jy0zprq",
@@ -1700,7 +1828,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "00:57:58",
       "thumbnail": "https://assets.phiztv.com/api-assets/95b15347-3d5a-47ef-be1d-eb562a23ed97.jpg",
       "link": "/watch/4l6Jy0zprq",
       "views": 0,
@@ -1744,7 +1872,7 @@
         "showViews": true,
         "commentsEnabled": true
       },
-      "videoExternalId": null
+      "videoExternalId": "vjsooazu"
     },
     {
       "id": "aZjMO34pVL",
@@ -1764,7 +1892,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "02:05:02",
       "thumbnail": "https://assets.phiztv.com/api-assets/3b025b34-356f-4e55-aa02-470c72ab6256.jpg",
       "link": "/watch/aZjMO34pVL",
       "views": 0,
@@ -1892,7 +2020,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:07:47",
       "thumbnail": "https://assets.phiztv.com/api-assets/1b410533-25ab-41bc-b431-91b460f6ed39.jpg",
       "link": "/watch/OepxGr0kyP",
       "views": 0,
@@ -1956,7 +2084,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "02:12:37",
       "thumbnail": "https://assets.phiztv.com/api-assets/22fda335-0f52-457d-9ce8-c762d2298b5c.jpg",
       "link": "/watch/vG63y71kg0",
       "views": 0,
@@ -2020,7 +2148,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:37:24",
       "thumbnail": "https://assets.phiztv.com/api-assets/bddc00cf-963f-47fb-beb8-24e32a3ff914.jpg",
       "link": "/watch/yXjYG72pJD",
       "views": 0,
@@ -2084,7 +2212,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:02:19",
       "thumbnail": "https://assets.phiztv.com/api-assets/17b04804-2b77-46f6-8f13-c32e60c8357b.jpg",
       "link": "/watch/B0jBGmYkmY",
       "views": 0,
@@ -2148,7 +2276,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "03:35:11",
       "thumbnail": "https://assets.phiztv.com/api-assets/fe895b10-6759-412f-a829-a7ab1d29aad6.jpg",
       "link": "/watch/VZpa3XbjNv",
       "views": 0,
@@ -2212,7 +2340,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:20:41",
       "thumbnail": "https://assets.phiztv.com/api-assets/875fb425-3024-4fc0-a13a-ea69eef95e2c.jpg",
       "link": "/watch/JOj0dMojX4",
       "views": 0,
@@ -2276,7 +2404,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:03:26",
       "thumbnail": "https://assets.phiztv.com/api-assets/b7edd5e9-736a-4691-8818-a033ed9b70e5.jpg",
       "link": "/watch/gr6bKGejXz",
       "views": 0,
@@ -2340,7 +2468,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:34:59",
       "thumbnail": "https://assets.phiztv.com/api-assets/4806f577-ab45-4264-8f68-28003fb01a4c.jpg",
       "link": "/watch/WPkzzWmkYm",
       "views": 0,
@@ -7312,7 +7440,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 40,
+        "views": 45,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7460,7 +7588,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10540,
+        "views": 10558,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -7855,7 +7983,7 @@
         "likes": 66,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 1593,
+        "views": 1594,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 710
@@ -8428,7 +8556,7 @@
         "likes": 7,
         "dislikes": 0,
         "subscribers": 1,
-        "views": 174,
+        "views": 178,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 88
@@ -9217,7 +9345,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2734,
+        "views": 2742,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -10465,7 +10593,7 @@
         "likes": 177,
         "dislikes": 1,
         "subscribers": 13,
-        "views": 10323,
+        "views": 10324,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1074
@@ -11236,7 +11364,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 3956,
+        "views": 3973,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -13111,7 +13239,7 @@
         "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 37,
+        "views": 38,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -14024,7 +14152,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13364,
+        "views": 13376,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -20216,70 +20344,6 @@
       "videoExternalId": "vjsommkg"
     },
     {
-      "id": "Pap8GyYkmW",
-      "handle": "gap-8h-duda-nagle-aproveita-feriado-de-dia-das-criancas-com-namorada-e-zoe-filha-com-sabrina-sat-1",
-      "name": "Duda Nagle aproveita feriado de Dia das Crianças com namorada e Zoe, filha com Sabrina Sat",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Inscreva-se na LeoDias TV",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Inscreva-se na LeoDias TV"
-          }
-        ]
-      },
-      "duration": "00:00:44",
-      "thumbnail": "https://cdn.vpplayer.tech/agmipodi/encode/vjsommkp/thumbnails/retina.jpg",
-      "link": "/watch/Pap8GyYkmW",
-      "views": 0,
-      "channel": {
-        "id": "xdYkrxX6ZD",
-        "name": "LeoDias TV",
-        "handle": "leodias",
-        "image": "https://assets.phiztv.com/api-assets/3f9261c5-4ba1-4e66-9c76-37cf40b4749d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-10-14T18:38:49.436485",
-      "scheduledAt": "2026-10-14T18:38:00",
-      "liveStartDate": null,
-      "type": 2,
-      "isShort": false,
-      "status": 4,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": "vjsommkp"
-    },
-    {
       "id": "eM61wP8kmB",
       "handle": "darlin-discute-com-fran-por-alho-na-comida-em-a-fazenda-enfia-no-c-1",
       "name": "Darlin discute com Fran por alho na comida, em  A Fazenda",
@@ -20342,6 +20406,70 @@
         "commentsEnabled": true
       },
       "videoExternalId": "vjsommkh"
+    },
+    {
+      "id": "Pap8GyYkmW",
+      "handle": "gap-8h-duda-nagle-aproveita-feriado-de-dia-das-criancas-com-namorada-e-zoe-filha-com-sabrina-sat-1",
+      "name": "Duda Nagle aproveita feriado de Dia das Crianças com namorada e Zoe, filha com Sabrina Sat",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Inscreva-se na LeoDias TV",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Inscreva-se na LeoDias TV"
+          }
+        ]
+      },
+      "duration": "00:00:44",
+      "thumbnail": "https://cdn.vpplayer.tech/agmipodi/encode/vjsommkp/thumbnails/retina.jpg",
+      "link": "/watch/Pap8GyYkmW",
+      "views": 0,
+      "channel": {
+        "id": "xdYkrxX6ZD",
+        "name": "LeoDias TV",
+        "handle": "leodias",
+        "image": "https://assets.phiztv.com/api-assets/3f9261c5-4ba1-4e66-9c76-37cf40b4749d.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-10-14T18:38:49.436485",
+      "scheduledAt": "2026-10-14T18:38:00",
+      "liveStartDate": null,
+      "type": 2,
+      "isShort": false,
+      "status": 4,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": "vjsommkp"
     },
     {
       "id": "Mg6wM4bky1",
@@ -22873,7 +23001,7 @@
         "likes": 211,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 11290,
+        "views": 11291,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 867
@@ -30930,7 +31058,7 @@
         "likes": 220,
         "dislikes": 1,
         "subscribers": 15,
-        "views": 10332,
+        "views": 10333,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1553
@@ -32194,10 +32322,10 @@
         "likes": 7,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 103,
+        "views": 105,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 47
+        "messages": 50
       },
       "user": null,
       "isPremium": false,
@@ -35184,7 +35312,7 @@
         "likes": 257,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 13079,
+        "views": 13081,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1914
@@ -45559,7 +45687,7 @@
         "likes": 245,
         "dislikes": 1,
         "subscribers": 21,
-        "views": 12680,
+        "views": 12682,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1352
@@ -66293,10 +66421,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 176,
+        "likes": 177,
         "dislikes": 0,
         "subscribers": 22,
-        "views": 5730,
+        "views": 5732,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 289
@@ -67559,10 +67687,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 156,
+        "likes": 157,
         "dislikes": 0,
         "subscribers": 16,
-        "views": 4079,
+        "views": 4080,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 122
@@ -69097,7 +69225,7 @@
         "likes": 265,
         "dislikes": 0,
         "subscribers": 13,
-        "views": 11836,
+        "views": 11838,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 733
@@ -71956,7 +72084,7 @@
         "likes": 310,
         "dislikes": 2,
         "subscribers": 22,
-        "views": 12624,
+        "views": 12626,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 912
@@ -74446,10 +74574,10 @@
         "likes": 26,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 770,
-        "realtimeViewers": 1,
+        "views": 777,
+        "realtimeViewers": 0,
         "comments": 0,
-        "messages": 58
+        "messages": 60
       },
       "user": null,
       "isPremium": false,
@@ -74510,7 +74638,7 @@
         "likes": 11,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 385,
+        "views": 391,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 21
@@ -74574,7 +74702,7 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 259,
+        "views": 263,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 43
@@ -74638,7 +74766,7 @@
         "likes": 4,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 44,
+        "views": 47,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 4
@@ -74702,7 +74830,7 @@
         "likes": 9,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 501,
+        "views": 504,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 12
@@ -74766,7 +74894,7 @@
         "likes": 6,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 76,
+        "views": 84,
         "realtimeViewers": 1,
         "comments": 0,
         "messages": 11
@@ -74830,7 +74958,7 @@
         "likes": 3,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1171,
+        "views": 1189,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 21
@@ -74894,7 +75022,7 @@
         "likes": 13,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 558,
+        "views": 561,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 23
@@ -74958,7 +75086,7 @@
         "likes": 16,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 773,
+        "views": 777,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 159
@@ -84691,10 +84819,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 148,
+        "likes": 149,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 3039,
+        "views": 3040,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 535
@@ -85562,10 +85690,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 170,
+        "likes": 171,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 3513,
+        "views": 3514,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 290
@@ -86433,10 +86561,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 158,
+        "likes": 159,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 2805,
+        "views": 2809,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 269
@@ -87571,7 +87699,7 @@
         "likes": 289,
         "dislikes": 0,
         "subscribers": 17,
-        "views": 10828,
+        "views": 10830,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1097
@@ -89057,10 +89185,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 158,
+        "likes": 159,
         "dislikes": 0,
         "subscribers": 7,
-        "views": 3597,
+        "views": 3600,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 520
@@ -90429,7 +90557,7 @@
         "likes": 339,
         "dislikes": 3,
         "subscribers": 17,
-        "views": 12833,
+        "views": 12834,
         "realtimeViewers": 0,
         "comments": 3,
         "messages": 1523
@@ -91341,10 +91469,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 180,
+        "likes": 181,
         "dislikes": 0,
         "subscribers": 18,
-        "views": 3271,
+        "views": 3272,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 265
@@ -91946,10 +92074,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 149,
+        "likes": 150,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 2501,
+        "views": 2504,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 356
@@ -96295,7 +96423,7 @@
         "likes": 205,
         "dislikes": 1,
         "subscribers": 28,
-        "views": 4525,
+        "views": 4526,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 333
@@ -96979,7 +97107,7 @@
         "likes": 24,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1052,
+        "views": 1057,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 59
@@ -97040,11 +97168,11 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 31,
+        "likes": 32,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2352,
-        "realtimeViewers": 3,
+        "views": 2357,
+        "realtimeViewers": 7,
         "comments": 0,
         "messages": 113
       },
@@ -97107,7 +97235,7 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 891,
+        "views": 895,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 62
@@ -98034,7 +98162,7 @@
         "likes": 473,
         "dislikes": 2,
         "subscribers": 34,
-        "views": 15163,
+        "views": 15164,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 1648
@@ -101064,7 +101192,7 @@
         "likes": 611,
         "dislikes": 1,
         "subscribers": 47,
-        "views": 27702,
+        "views": 27704,
         "realtimeViewers": 0,
         "comments": 10,
         "messages": 3162
@@ -102830,7 +102958,7 @@
         "likes": 16,
         "dislikes": 1,
         "subscribers": 1,
-        "views": 305,
+        "views": 306,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 24
@@ -104670,7 +104798,7 @@
         "likes": 496,
         "dislikes": 4,
         "subscribers": 192,
-        "views": 21959,
+        "views": 21960,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 2223
@@ -106666,7 +106794,7 @@
         "likes": 9,
         "dislikes": 1,
         "subscribers": 6,
-        "views": 243,
+        "views": 244,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -113109,70 +113237,6 @@
       "videoExternalId": null
     },
     {
-      "id": "94pe3xDjga",
-      "handle": "87-remate-gado-de-qualidade",
-      "name": "87º Remate Gado De Qualidade",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/32b1727b-8290-4e2f-ac48-a9295e4dbbe9.jpg",
-      "link": "/watch/94pe3xDjga",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T12:09:52.342002",
-      "scheduledAt": "2026-12-14T22:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "q06ZK9BjvZ",
       "handle": "1-leilao-nelore-raca",
       "name": "1º Leilão Nelore Raça",
@@ -113301,9 +113365,9 @@
       "videoExternalId": null
     },
     {
-      "id": "W46K4A7jbB",
-      "handle": "leilao-guarita",
-      "name": "Leilão Guarita",
+      "id": "94pe3xDjga",
+      "handle": "87-remate-gado-de-qualidade",
+      "name": "87º Remate Gado De Qualidade",
       "description": {
         "blocks": [
           {
@@ -113319,8 +113383,8 @@
         ]
       },
       "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e6f91156-a48b-4eb3-9ab0-9edbd6db694f.jpg",
-      "link": "/watch/W46K4A7jbB",
+      "thumbnail": "https://assets.phiztv.com/api-assets/32b1727b-8290-4e2f-ac48-a9295e4dbbe9.jpg",
+      "link": "/watch/94pe3xDjga",
       "views": 0,
       "channel": {
         "id": "xQAkdxxkd8",
@@ -113336,136 +113400,8 @@
         }
       },
       "event": null,
-      "createdAt": "2026-12-10T11:53:26.87911",
-      "scheduledAt": "2026-12-13T16:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "ObpXxbNp7V",
-      "handle": "ii-leilao-virtual-conexao-genetica",
-      "name": "II Leilão Virtual Conexão Genética",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/9e945942-1b50-49d5-a706-b98ab87c5a6a.jpg",
-      "link": "/watch/ObpXxbNp7V",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T11:50:18.410316",
-      "scheduledAt": "2026-12-13T12:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "q5pGQ07jnR",
-      "handle": "leilao-pintado-fest-2026-2",
-      "name": "Leilão Pintado Fest 2026",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/b629eadb-671d-4eb9-ab9e-76dfb9b11af7.jpg",
-      "link": "/watch/q5pGQ07jnR",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T11:51:15.0949",
-      "scheduledAt": "2026-12-13T12:00:00",
+      "createdAt": "2026-12-10T12:09:52.342002",
+      "scheduledAt": "2026-12-14T21:00:00",
       "liveStartDate": null,
       "type": 1,
       "isShort": false,
@@ -113621,70 +113557,6 @@
       "videoExternalId": null
     },
     {
-      "id": "B0jB2dvjmY",
-      "handle": "transmissao-ao-vivo-da-super-geek",
-      "name": "Transmissão ao vivo da Super Geek",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Super Geek",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Super Geek"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/5c3797c4-eb7a-4fe6-9709-8badf826dd16.png",
-      "link": "/watch/B0jB2dvjmY",
-      "views": 0,
-      "channel": {
-        "id": "2D5jW3ljMZ",
-        "name": "Super Geek",
-        "handle": "supergeek1597",
-        "image": "https://assets.phiztv.com/api-assets/dba6aef6-2047-4832-b7f0-d505639a935d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:50:50.826434",
-      "scheduledAt": "2026-05-04T13:43:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 1,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "VZpaB7O6Nv",
       "handle": "transmissao-ao-vivo-da-rede-metropoli",
       "name": "Transmissão ao vivo da Rede Metropoli",
@@ -113728,6 +113600,70 @@
       "status": 11,
       "metrics": {
         "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "B0jB2dvjmY",
+      "handle": "transmissao-ao-vivo-da-super-geek",
+      "name": "Transmissão ao vivo da Super Geek",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Transmissão ao vivo da Super Geek",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Transmissão ao vivo da Super Geek"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/5c3797c4-eb7a-4fe6-9709-8badf826dd16.png",
+      "link": "/watch/B0jB2dvjmY",
+      "views": 0,
+      "channel": {
+        "id": "2D5jW3ljMZ",
+        "name": "Super Geek",
+        "handle": "supergeek1597",
+        "image": "https://assets.phiztv.com/api-assets/dba6aef6-2047-4832-b7f0-d505639a935d.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-05-04T08:50:50.826434",
+      "scheduledAt": "2026-05-04T13:43:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
@@ -114705,18 +114641,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1277,
+      "unicos": 1279,
       "totais_informados": [
-        1277
+        1279
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
       "paginas_incluindo_final_vazia": 82,
-      "unicos": 1208,
+      "unicos": 1207,
       "totais_informados": [
-        1208
+        1207
       ]
     },
     {
@@ -114725,9 +114661,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 114,
+      "unicos": 116,
       "totais_informados": [
-        114
+        116
       ]
     },
     {
