@@ -15,6 +15,9 @@ https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.
 #EXTINF:-1 tvg-id="EQz6oy3kqx" tvg-name="Entretendo" tvg-logo="https://assets.phiztv.com/api-assets/78e802c2-c15d-4a69-aee2-924e0b236a64.png" group-title="Ao vivo",Entretendo
 #EXTGRP:Ao vivo
 https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8
+#EXTINF:-1 tvg-id="xQAkdxxkd8" tvg-name="Lance Rural" tvg-logo="https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png" group-title="Ao vivo",Lance Rural
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/db572961-8806-4177-8816-411a19ec2f3b/index.m3u8
 #EXTINF:-1 tvg-id="xaZjMvOkVL" tvg-name="Leo Lully" tvg-logo="https://assets.phiztv.com/api-assets/a79ee5e6-8e34-4f04-b2da-2d8d65d7d7b9.png" group-title="Ao vivo",Leo Lully
 #EXTGRP:Ao vivo
 https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8
