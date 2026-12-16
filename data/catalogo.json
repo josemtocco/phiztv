@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-15T13:53:58.182742+00:00",
+  "coletado_em": "2026-12-16T08:31:57.669831+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -13,8 +13,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 16,
-        "videos": 131
+        "subscribers": 17,
+        "videos": 129
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -310,8 +310,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 61,
-        "videos": 1
+        "subscribers": 62,
+        "videos": 0
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -442,7 +442,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 14,
+        "subscribers": 15,
         "videos": 1
       },
       "isPremium": false,
@@ -1498,8 +1498,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 359,
-        "videos": 592
+        "subscribers": 360,
+        "videos": 593
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1554,6 +1554,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "D5jWKPwjMZ",
+      "handle": "alucinados-por-velocidade-in-live-stock-car-stock-light-f4-brasil-e-turismo-nacional",
+      "name": "🏎️ ALUCINADOS POR VELOCIDADE IN LIVE | Stock Car, Stock Light, F4 Brasil e Turismo Nacional",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🏎️ ALUCINADOS POR VELOCIDADE IN LIVE | Stock Car, Stock Light, F4 Brasil e Turismo Nacional\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🏎️ ALUCINADOS POR VELOCIDADE IN LIVE | Stock Car, Stock Light, F4 Brasil e Turismo Nacional\n\n"
+          }
+        ]
+      },
+      "duration": "01:20:22",
+      "thumbnail": "https://assets.phiztv.com/api-assets/a61f552d-f4c5-4e69-b477-0a8ac661e5dc.jpg",
+      "link": "/watch/D5jWKPwjMZ",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-15T23:02:59.526256",
+      "scheduledAt": "2026-12-15T23:09:29.789446",
+      "liveStartDate": "2026-12-15T23:09:29.789447",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": "vjsoocup"
+    },
     {
       "id": "n1kyJ1Lp90",
       "handle": "raio-x-garage-ao-vivo-19",
@@ -7588,7 +7652,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10570,
+        "views": 10572,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -10593,7 +10657,7 @@
         "likes": 177,
         "dislikes": 1,
         "subscribers": 13,
-        "views": 10328,
+        "views": 10329,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1074
@@ -11364,7 +11428,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 3987,
+        "views": 3988,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -20344,70 +20408,6 @@
       "videoExternalId": "vjsommkg"
     },
     {
-      "id": "Pap8GyYkmW",
-      "handle": "gap-8h-duda-nagle-aproveita-feriado-de-dia-das-criancas-com-namorada-e-zoe-filha-com-sabrina-sat-1",
-      "name": "Duda Nagle aproveita feriado de Dia das Crianças com namorada e Zoe, filha com Sabrina Sat",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Inscreva-se na LeoDias TV",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Inscreva-se na LeoDias TV"
-          }
-        ]
-      },
-      "duration": "00:00:44",
-      "thumbnail": "https://cdn.vpplayer.tech/agmipodi/encode/vjsommkp/thumbnails/retina.jpg",
-      "link": "/watch/Pap8GyYkmW",
-      "views": 0,
-      "channel": {
-        "id": "xdYkrxX6ZD",
-        "name": "LeoDias TV",
-        "handle": "leodias",
-        "image": "https://assets.phiztv.com/api-assets/3f9261c5-4ba1-4e66-9c76-37cf40b4749d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-10-14T18:38:49.436485",
-      "scheduledAt": "2026-10-14T18:38:00",
-      "liveStartDate": null,
-      "type": 2,
-      "isShort": false,
-      "status": 4,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": "vjsommkp"
-    },
-    {
       "id": "eM61wP8kmB",
       "handle": "darlin-discute-com-fran-por-alho-na-comida-em-a-fazenda-enfia-no-c-1",
       "name": "Darlin discute com Fran por alho na comida, em  A Fazenda",
@@ -20470,6 +20470,70 @@
         "commentsEnabled": true
       },
       "videoExternalId": "vjsommkh"
+    },
+    {
+      "id": "Pap8GyYkmW",
+      "handle": "gap-8h-duda-nagle-aproveita-feriado-de-dia-das-criancas-com-namorada-e-zoe-filha-com-sabrina-sat-1",
+      "name": "Duda Nagle aproveita feriado de Dia das Crianças com namorada e Zoe, filha com Sabrina Sat",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Inscreva-se na LeoDias TV",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Inscreva-se na LeoDias TV"
+          }
+        ]
+      },
+      "duration": "00:00:44",
+      "thumbnail": "https://cdn.vpplayer.tech/agmipodi/encode/vjsommkp/thumbnails/retina.jpg",
+      "link": "/watch/Pap8GyYkmW",
+      "views": 0,
+      "channel": {
+        "id": "xdYkrxX6ZD",
+        "name": "LeoDias TV",
+        "handle": "leodias",
+        "image": "https://assets.phiztv.com/api-assets/3f9261c5-4ba1-4e66-9c76-37cf40b4749d.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-10-14T18:38:49.436485",
+      "scheduledAt": "2026-10-14T18:38:00",
+      "liveStartDate": null,
+      "type": 2,
+      "isShort": false,
+      "status": 4,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": "vjsommkp"
     },
     {
       "id": "Mg6wM4bky1",
@@ -26161,7 +26225,7 @@
         "likes": 122,
         "dislikes": 0,
         "subscribers": 13,
-        "views": 3839,
+        "views": 3840,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 250
@@ -28449,7 +28513,7 @@
         "likes": 229,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13009,
+        "views": 13010,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -32322,10 +32386,10 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 106,
+        "views": 107,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 51
+        "messages": 53
       },
       "user": null,
       "isPremium": false,
@@ -46949,7 +47013,7 @@
         "likes": 10,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 696,
+        "views": 697,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 15
@@ -74529,70 +74593,6 @@
       "videoExternalId": null
     },
     {
-      "id": "vG63dXvjg0",
-      "handle": "transmissao-ao-vivo-da-bora-filmes",
-      "name": "Transmissão ao vivo da Bora Filmes",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Bora Filmes",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Bora Filmes"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e54edde5-a2c8-4a27-9f84-81e441cf3d8c.png",
-      "link": "/watch/vG63dXvjg0",
-      "views": 0,
-      "channel": {
-        "id": "G156VvG6Yq",
-        "name": "Bora Filmes",
-        "handle": "borafilmes9992",
-        "image": "https://assets.phiztv.com/api-assets/3bb92085-0e4a-4365-b501-39566c91523d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:53:00.404297",
-      "scheduledAt": "2026-05-04T16:34:24.794659",
-      "liveStartDate": "2026-05-04T16:34:24.794661",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 26,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 784,
-        "realtimeViewers": 1,
-        "comments": 0,
-        "messages": 62
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "yXjYP1D6JD",
       "handle": "transmissao-ao-vivo-da-travel-plus",
       "name": "Transmissão ao vivo da Travel Plus",
@@ -74635,13 +74635,13 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 11,
+        "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
         "views": 393,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 22
+        "messages": 23
       },
       "user": null,
       "isPremium": false,
@@ -74958,7 +74958,7 @@
         "likes": 3,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1191,
+        "views": 1192,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 21
@@ -75022,7 +75022,7 @@
         "likes": 13,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 564,
+        "views": 565,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 23
@@ -75725,7 +75725,7 @@
         "likes": 312,
         "dislikes": 1,
         "subscribers": 31,
-        "views": 10058,
+        "views": 10059,
         "realtimeViewers": 0,
         "comments": 3,
         "messages": 932
@@ -81502,10 +81502,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 188,
+        "likes": 189,
         "dislikes": 0,
         "subscribers": 17,
-        "views": 4502,
+        "views": 4504,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 863
@@ -97107,7 +97107,7 @@
         "likes": 24,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1060,
+        "views": 1061,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 59
@@ -97171,8 +97171,8 @@
         "likes": 32,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2361,
-        "realtimeViewers": 14,
+        "views": 2362,
+        "realtimeViewers": 9,
         "comments": 0,
         "messages": 113
       },
@@ -97236,7 +97236,7 @@
         "dislikes": 1,
         "subscribers": 0,
         "views": 897,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 62
       },
@@ -112127,74 +112127,6 @@
       "videoExternalId": null
     },
     {
-      "id": "9aNk7oNk2Q",
-      "handle": null,
-      "name": "🔴B - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "02:14:11",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
-      "link": "/watch/9aNk7oNk2Q",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-16T16:25:30.52232",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:34.991253",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 6,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 5,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 4
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "G156VZ16Yq",
       "handle": null,
       "name": "🔴 A - Dia 2: Finais Open Qualifiers",
@@ -112248,6 +112180,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 147
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "9aNk7oNk2Q",
+      "handle": null,
+      "name": "🔴B - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "02:14:11",
+      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
+      "link": "/watch/9aNk7oNk2Q",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-16T16:25:30.52232",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:34.991253",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 6,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 5,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 4
       },
       "user": null,
       "isPremium": false,
@@ -113941,134 +113941,6 @@
       "videoExternalId": null
     },
     {
-      "id": "8ykgqx76b4",
-      "handle": "lance-na-tv-38",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/19d895fe-3868-4e4a-9296-f5a0b83ff8b8.jpg",
-      "link": "/watch/8ykgqx76b4",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T13:07:49.434402",
-      "scheduledAt": "2026-12-15T22:45:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "KJjRE9D6dz",
-      "handle": "remate-gado-geral-tb-especial-de-natal",
-      "name": "Remate Gado Geral TB – Especial De Natal",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/2e6938f2-642c-4407-9a39-21c1cb438d81.jpg",
-      "link": "/watch/KJjRE9D6dz",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T13:06:43.789355",
-      "scheduledAt": "2026-12-15T22:30:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "eM611AD6mB",
       "handle": "hora-da-aguia-105-tudo-sobre-o-sao-jose-ec-09-11-2026",
       "name": "HORA DA ÁGUIA #105 | TUDO SOBRE O SÃO JOSÉ EC | 09-11-2026",
@@ -114197,70 +114069,6 @@
       "videoExternalId": null
     },
     {
-      "id": "B0jB2dvjmY",
-      "handle": "transmissao-ao-vivo-da-super-geek",
-      "name": "Transmissão ao vivo da Super Geek",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Super Geek",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Super Geek"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/5c3797c4-eb7a-4fe6-9709-8badf826dd16.png",
-      "link": "/watch/B0jB2dvjmY",
-      "views": 0,
-      "channel": {
-        "id": "2D5jW3ljMZ",
-        "name": "Super Geek",
-        "handle": "supergeek1597",
-        "image": "https://assets.phiztv.com/api-assets/dba6aef6-2047-4832-b7f0-d505639a935d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:50:50.826434",
-      "scheduledAt": "2026-05-04T13:43:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 1,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "VZpaB7O6Nv",
       "handle": "transmissao-ao-vivo-da-rede-metropoli",
       "name": "Transmissão ao vivo da Rede Metropoli",
@@ -114304,6 +114112,70 @@
       "status": 11,
       "metrics": {
         "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "B0jB2dvjmY",
+      "handle": "transmissao-ao-vivo-da-super-geek",
+      "name": "Transmissão ao vivo da Super Geek",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Transmissão ao vivo da Super Geek",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Transmissão ao vivo da Super Geek"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/5c3797c4-eb7a-4fe6-9709-8badf826dd16.png",
+      "link": "/watch/B0jB2dvjmY",
+      "views": 0,
+      "channel": {
+        "id": "2D5jW3ljMZ",
+        "name": "Super Geek",
+        "handle": "supergeek1597",
+        "image": "https://assets.phiztv.com/api-assets/dba6aef6-2047-4832-b7f0-d505639a935d.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-05-04T08:50:50.826434",
+      "scheduledAt": "2026-05-04T13:43:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
@@ -115289,10 +115161,10 @@
     {
       "endpoint": "videos/live",
       "filtro": {},
-      "paginas_incluindo_final_vazia": 83,
-      "unicos": 1217,
+      "paginas_incluindo_final_vazia": 82,
+      "unicos": 1215,
       "totais_informados": [
-        1217
+        1215
       ]
     },
     {
@@ -115399,10 +115271,10 @@
       "filtro": {
         "channelId": "G156VvG6Yq"
       },
-      "paginas_incluindo_final_vazia": 2,
-      "unicos": 1,
+      "paginas_incluindo_final_vazia": 1,
+      "unicos": 0,
       "totais_informados": [
-        1
+        0
       ]
     },
     {
@@ -115796,9 +115668,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 41,
-      "unicos": 592,
+      "unicos": 593,
       "totais_informados": [
-        592
+        593
       ]
     },
     {

@@ -1,8 +1,5 @@
 #EXTM3U
 #EXTSIZE:medium
-#EXTINF:-1 tvg-id="G156VvG6Yq" tvg-name="Bora Filmes" tvg-logo="https://assets.phiztv.com/api-assets/3bb92085-0e4a-4365-b501-39566c91523d.png" group-title="Ao vivo",Bora Filmes
-#EXTGRP:Ao vivo
-https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8
 #EXTINF:-1 tvg-id="xdYkr7JpZD" tvg-name="BR IN TV" tvg-logo="https://assets.phiztv.com/api-assets/e7e74c11-0804-496e-bcf1-61bbe67e84cd.jpg" group-title="Ao vivo",BR IN TV
 #EXTGRP:Ao vivo
 https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8
