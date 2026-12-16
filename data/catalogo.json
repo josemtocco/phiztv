@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-16T08:31:57.669831+00:00",
+  "coletado_em": "2026-12-16T21:02:28.216773+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -310,8 +310,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 62,
-        "videos": 0
+        "subscribers": 63,
+        "videos": 1
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1498,7 +1498,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 360,
+        "subscribers": 361,
         "videos": 593
       },
       "isPremium": false,
@@ -1728,7 +1728,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1,
+        "views": 3,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7652,7 +7652,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10572,
+        "views": 10576,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -9409,7 +9409,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2753,
+        "views": 2765,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -11428,7 +11428,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 3988,
+        "views": 4000,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -35376,7 +35376,7 @@
         "likes": 257,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 13081,
+        "views": 13082,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1914
@@ -42832,7 +42832,7 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 205,
+        "likes": 206,
         "dislikes": 1,
         "subscribers": 14,
         "views": 8949,
@@ -74593,6 +74593,70 @@
       "videoExternalId": null
     },
     {
+      "id": "vG63dXvjg0",
+      "handle": "transmissao-ao-vivo-da-bora-filmes",
+      "name": "Transmissão ao vivo da Bora Filmes",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Transmissão ao vivo da Bora Filmes",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Transmissão ao vivo da Bora Filmes"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/e54edde5-a2c8-4a27-9f84-81e441cf3d8c.png",
+      "link": "/watch/vG63dXvjg0",
+      "views": 0,
+      "channel": {
+        "id": "G156VvG6Yq",
+        "name": "Bora Filmes",
+        "handle": "borafilmes9992",
+        "image": "https://assets.phiztv.com/api-assets/3bb92085-0e4a-4365-b501-39566c91523d.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-05-04T08:53:00.404297",
+      "scheduledAt": "2026-05-04T16:34:24.794659",
+      "liveStartDate": "2026-05-04T16:34:24.794661",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 27,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 785,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 63
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "yXjYP1D6JD",
       "handle": "transmissao-ao-vivo-da-travel-plus",
       "name": "Transmissão ao vivo da Travel Plus",
@@ -74638,7 +74702,7 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 393,
+        "views": 394,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 23
@@ -74702,7 +74766,7 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 268,
+        "views": 269,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 46
@@ -74830,7 +74894,7 @@
         "likes": 9,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 505,
+        "views": 506,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -74894,7 +74958,7 @@
         "likes": 6,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 86,
+        "views": 87,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 11
@@ -74961,7 +75025,7 @@
         "views": 1192,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 21
+        "messages": 25
       },
       "user": null,
       "isPremium": false,
@@ -75022,10 +75086,10 @@
         "likes": 13,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 565,
+        "views": 567,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 23
+        "messages": 24
       },
       "user": null,
       "isPremium": false,
@@ -95768,7 +95832,7 @@
         "likes": 388,
         "dislikes": 0,
         "subscribers": 25,
-        "views": 18215,
+        "views": 18216,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 1562
@@ -97171,8 +97235,8 @@
         "likes": 32,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2362,
-        "realtimeViewers": 9,
+        "views": 2367,
+        "realtimeViewers": 5,
         "comments": 0,
         "messages": 113
       },
@@ -97235,8 +97299,8 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 897,
-        "realtimeViewers": 1,
+        "views": 899,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 62
       },
@@ -105596,7 +105660,7 @@
         "likes": 303,
         "dislikes": 0,
         "subscribers": 121,
-        "views": 8027,
+        "views": 8028,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 1291
@@ -114069,70 +114133,6 @@
       "videoExternalId": null
     },
     {
-      "id": "VZpaB7O6Nv",
-      "handle": "transmissao-ao-vivo-da-rede-metropoli",
-      "name": "Transmissão ao vivo da Rede Metropoli",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Rede Metropoli",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Rede Metropoli"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7517405c-c607-4f93-bb00-969fb70e566a.png",
-      "link": "/watch/VZpaB7O6Nv",
-      "views": 0,
-      "channel": {
-        "id": "2n1kyROp90",
-        "name": "Rede Metropoli",
-        "handle": "redemetropoli3874",
-        "image": "https://assets.phiztv.com/api-assets/ecbcf56e-8908-4537-aa21-71e2ac00b93f.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:50:37.890793",
-      "scheduledAt": "2026-05-04T13:43:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "B0jB2dvjmY",
       "handle": "transmissao-ao-vivo-da-super-geek",
       "name": "Transmissão ao vivo da Super Geek",
@@ -114176,6 +114176,70 @@
       "status": 11,
       "metrics": {
         "likes": 1,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "VZpaB7O6Nv",
+      "handle": "transmissao-ao-vivo-da-rede-metropoli",
+      "name": "Transmissão ao vivo da Rede Metropoli",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Transmissão ao vivo da Rede Metropoli",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Transmissão ao vivo da Rede Metropoli"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7517405c-c607-4f93-bb00-969fb70e566a.png",
+      "link": "/watch/VZpaB7O6Nv",
+      "views": 0,
+      "channel": {
+        "id": "2n1kyROp90",
+        "name": "Rede Metropoli",
+        "handle": "redemetropoli3874",
+        "image": "https://assets.phiztv.com/api-assets/ecbcf56e-8908-4537-aa21-71e2ac00b93f.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-05-04T08:50:37.890793",
+      "scheduledAt": "2026-05-04T13:43:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
@@ -115153,18 +115217,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1279,
+      "unicos": 1280,
       "totais_informados": [
-        1279
+        1280
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
-      "paginas_incluindo_final_vazia": 82,
-      "unicos": 1215,
+      "paginas_incluindo_final_vazia": 83,
+      "unicos": 1216,
       "totais_informados": [
-        1215
+        1216
       ]
     },
     {
@@ -115271,10 +115335,10 @@
       "filtro": {
         "channelId": "G156VvG6Yq"
       },
-      "paginas_incluindo_final_vazia": 1,
-      "unicos": 0,
+      "paginas_incluindo_final_vazia": 2,
+      "unicos": 1,
       "totais_informados": [
-        0
+        1
       ]
     },
     {
