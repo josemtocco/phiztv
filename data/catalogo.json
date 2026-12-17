@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-17T12:56:47.251340+00:00",
+  "coletado_em": "2026-12-17T22:01:32.035139+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 17,
-        "videos": 129
+        "videos": 128
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -343,7 +343,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 34,
+        "subscribers": 35,
         "videos": 0
       },
       "isPremium": false,
@@ -409,7 +409,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 7,
+        "subscribers": 8,
         "videos": 1
       },
       "isPremium": false,
@@ -442,7 +442,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 16,
+        "subscribers": 17,
         "videos": 1
       },
       "isPremium": false,
@@ -673,7 +673,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 20,
+        "subscribers": 21,
         "videos": 1
       },
       "isPremium": false,
@@ -871,7 +871,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 1985,
+        "subscribers": 1986,
         "videos": 131
       },
       "isPremium": false,
@@ -1499,7 +1499,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 362,
-        "videos": 594
+        "videos": 595
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1617,70 +1617,6 @@
         "commentsEnabled": true
       },
       "videoExternalId": "vjsoodlm"
-    },
-    {
-      "id": "qBkEQ04kR4",
-      "handle": "lance-na-tv-39",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/b0a70fb6-bdfe-4135-ba2f-dff80313abd1.jpg",
-      "link": "/watch/qBkEQ04kR4",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T13:10:44.588294",
-      "scheduledAt": "2026-12-16T21:15:07.814711",
-      "liveStartDate": "2026-12-16T21:15:07.814712",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 1,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
     },
     {
       "id": "D5jWKPwjMZ",
@@ -1809,70 +1745,6 @@
         "commentsEnabled": true
       },
       "videoExternalId": "vjsooccu"
-    },
-    {
-      "id": "X7kQElOkxr",
-      "handle": "lance-na-tv-37",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/76af4c4e-395c-4a6b-bb3b-0520d89af839.jpg",
-      "link": "/watch/X7kQElOkxr",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-10T12:07:39.808561",
-      "scheduledAt": "2026-12-14T21:15:07.817799",
-      "liveStartDate": "2026-12-14T21:15:07.817801",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 4,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
     },
     {
       "id": "516NKlBjgM",
@@ -3840,7 +3712,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1,
+        "views": 2,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7780,7 +7652,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10579,
+        "views": 10584,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -11556,7 +11428,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4006,
+        "views": 4014,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -14344,7 +14216,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13382,
+        "views": 13383,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -74763,13 +74635,13 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 28,
+        "likes": 29,
         "dislikes": 1,
         "subscribers": 0,
         "views": 788,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 63
+        "messages": 67
       },
       "user": null,
       "isPremium": false,
@@ -74827,7 +74699,7 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 12,
+        "likes": 13,
         "dislikes": 1,
         "subscribers": 0,
         "views": 395,
@@ -74897,7 +74769,7 @@
         "views": 269,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 46
+        "messages": 47
       },
       "user": null,
       "isPremium": false,
@@ -75019,10 +74891,10 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 9,
+        "likes": 10,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 507,
+        "views": 508,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -75083,11 +74955,11 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 7,
+        "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
         "views": 90,
-        "realtimeViewers": 0,
+        "realtimeViewers": 9,
         "comments": 0,
         "messages": 11
       },
@@ -75147,10 +75019,10 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 3,
+        "likes": 4,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1194,
+        "views": 1195,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
@@ -75214,7 +75086,7 @@
         "likes": 13,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 568,
+        "views": 569,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 24
@@ -78946,10 +78818,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 244,
+        "likes": 245,
         "dislikes": 0,
         "subscribers": 27,
-        "views": 5797,
+        "views": 5799,
         "realtimeViewers": 0,
         "comments": 3,
         "messages": 353
@@ -81697,7 +81569,7 @@
         "likes": 189,
         "dislikes": 0,
         "subscribers": 17,
-        "views": 4505,
+        "views": 4507,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 863
@@ -97360,11 +97232,11 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 32,
+        "likes": 33,
         "dislikes": 5,
         "subscribers": 0,
         "views": 2367,
-        "realtimeViewers": 3,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 113
       },
@@ -101386,8 +101258,8 @@
         "subscribers": 47,
         "views": 27705,
         "realtimeViewers": 0,
-        "comments": 10,
-        "messages": 3162
+        "comments": 12,
+        "messages": 3163
       },
       "user": null,
       "isPremium": false,
@@ -113237,6 +113109,70 @@
       "videoExternalId": null
     },
     {
+      "id": "bN6LJKykGg",
+      "handle": "lance-na-tv-51",
+      "name": "Lance Na TV",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja.",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja."
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/b5706327-0b8f-4cd7-bee2-a96fbb0c3cbc.jpg",
+      "link": "/watch/bN6LJKykGg",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-17T13:46:08.02815",
+      "scheduledAt": "2027-01-01T21:15:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "X7kQEaOkxr",
       "handle": "lance-na-tv-50",
       "name": "Lance Na TV",
@@ -113941,6 +113877,70 @@
       "videoExternalId": null
     },
     {
+      "id": "94pe3w2jga",
+      "handle": "equipe-high-speed-brazil-edicao-2026-high-speed-cast-ao-vivo",
+      "name": "🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO\n\n"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/458adc1e-660a-4ab5-a2a1-dc9b9f0a3eab.jpg",
+      "link": "/watch/94pe3w2jga",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-17T20:51:43.185485",
+      "scheduledAt": "2026-12-17T23:00:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "QAkdNYy6d8",
       "handle": "lance-na-tv-40",
       "name": "Lance Na TV",
@@ -114041,7 +114041,7 @@
       },
       "event": null,
       "createdAt": "2026-12-14T12:04:05.255955",
-      "scheduledAt": "2026-12-17T22:00:00",
+      "scheduledAt": "2026-12-17T22:30:00",
       "liveStartDate": null,
       "type": 1,
       "isShort": false,
@@ -115281,9 +115281,9 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1282,
+      "unicos": 1280,
       "totais_informados": [
-        1282
+        1280
       ]
     },
     {
@@ -115301,9 +115301,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 116,
+      "unicos": 114,
       "totais_informados": [
-        116
+        114
       ]
     },
     {
