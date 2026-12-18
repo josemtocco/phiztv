@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-17T22:01:32.035139+00:00",
+  "coletado_em": "2026-12-18T05:14:33.952510+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 17,
-        "videos": 128
+        "videos": 126
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1554,6 +1554,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "94pe3w2jga",
+      "handle": "equipe-high-speed-brazil-edicao-2026-high-speed-cast-ao-vivo",
+      "name": "🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO\n\n"
+          }
+        ]
+      },
+      "duration": "02:20:36",
+      "thumbnail": "https://assets.phiztv.com/api-assets/458adc1e-660a-4ab5-a2a1-dc9b9f0a3eab.jpg",
+      "link": "/watch/94pe3w2jga",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-17T20:51:43.185485",
+      "scheduledAt": "2026-12-17T23:09:48.324987",
+      "liveStartDate": "2026-12-17T23:09:48.324989",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": "vjsooedb"
+    },
     {
       "id": "Pap8EYn6mW",
       "handle": "eduardo-salamonde-piloto-f4-italian-championship-high-speed-entrevista-ao-vivo",
@@ -7652,7 +7716,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10584,
+        "views": 10587,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -9325,7 +9389,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 1,
-        "views": 113,
+        "views": 114,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 33
@@ -10657,7 +10721,7 @@
         "likes": 177,
         "dislikes": 1,
         "subscribers": 13,
-        "views": 10330,
+        "views": 10334,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1074
@@ -11428,7 +11492,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4014,
+        "views": 4023,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -14216,7 +14280,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13383,
+        "views": 13385,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -32389,7 +32453,7 @@
         "views": 108,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 53
+        "messages": 54
       },
       "user": null,
       "isPremium": false,
@@ -71722,7 +71786,7 @@
         "likes": 11,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 553,
+        "views": 554,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -71790,7 +71854,7 @@
         "likes": 20,
         "dislikes": 0,
         "subscribers": 1,
-        "views": 330,
+        "views": 331,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -74641,7 +74705,7 @@
         "views": 788,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 67
+        "messages": 68
       },
       "user": null,
       "isPremium": false,
@@ -74703,7 +74767,7 @@
         "dislikes": 1,
         "subscribers": 0,
         "views": 395,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 23
       },
@@ -74766,7 +74830,7 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 269,
+        "views": 270,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 47
@@ -74958,8 +75022,8 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 90,
-        "realtimeViewers": 9,
+        "views": 92,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 11
       },
@@ -75086,7 +75150,7 @@
         "likes": 13,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 569,
+        "views": 570,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 24
@@ -77019,10 +77083,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 158,
+        "likes": 159,
         "dislikes": 1,
         "subscribers": 21,
-        "views": 3172,
+        "views": 3173,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 340
@@ -78821,7 +78885,7 @@
         "likes": 245,
         "dislikes": 0,
         "subscribers": 27,
-        "views": 5799,
+        "views": 5800,
         "realtimeViewers": 0,
         "comments": 3,
         "messages": 353
@@ -97171,7 +97235,7 @@
         "likes": 24,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1061,
+        "views": 1062,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 60
@@ -97235,8 +97299,8 @@
         "likes": 33,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2367,
-        "realtimeViewers": 0,
+        "views": 2369,
+        "realtimeViewers": 5,
         "comments": 0,
         "messages": 113
       },
@@ -112191,74 +112255,6 @@
       "videoExternalId": null
     },
     {
-      "id": "9aNk7oNk2Q",
-      "handle": null,
-      "name": "🔴B - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "02:14:11",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
-      "link": "/watch/9aNk7oNk2Q",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-16T16:25:30.52232",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:34.991253",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 6,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 5,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 4
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "G156VZ16Yq",
       "handle": null,
       "name": "🔴 A - Dia 2: Finais Open Qualifiers",
@@ -112312,6 +112308,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 147
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "9aNk7oNk2Q",
+      "handle": null,
+      "name": "🔴B - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "02:14:11",
+      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
+      "link": "/watch/9aNk7oNk2Q",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-16T16:25:30.52232",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:34.991253",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 6,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 5,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 4
       },
       "user": null,
       "isPremium": false,
@@ -113877,198 +113941,6 @@
       "videoExternalId": null
     },
     {
-      "id": "94pe3w2jga",
-      "handle": "equipe-high-speed-brazil-edicao-2026-high-speed-cast-ao-vivo",
-      "name": "🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "\\n\\n🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO\\n\\n",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "\n\n🎙️ EQUIPE HIGH SPEED BRAZIL | Edição 2026 | HIGH SPEED CAST | AO VIVO\n\n"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/458adc1e-660a-4ab5-a2a1-dc9b9f0a3eab.jpg",
-      "link": "/watch/94pe3w2jga",
-      "views": 0,
-      "channel": {
-        "id": "MbN6LYJjGg",
-        "name": "High Speed TV",
-        "handle": "highspeedtv",
-        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-17T20:51:43.185485",
-      "scheduledAt": "2026-12-17T23:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "QAkdNYy6d8",
-      "handle": "lance-na-tv-40",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/31ac5ecb-d142-4e36-bb6e-97733f8574e0.jpg",
-      "link": "/watch/QAkdNYy6d8",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T12:15:42.808608",
-      "scheduledAt": "2026-12-17T22:45:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "dYkrdxg6ZD",
-      "handle": "leilao-embrioes-hp",
-      "name": "Leilão Embriôes HP",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/57b309b9-736e-4845-b23e-bec86684d232.jpg",
-      "link": "/watch/dYkrdxg6ZD",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T12:04:05.255955",
-      "scheduledAt": "2026-12-17T22:30:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "eM611AD6mB",
       "handle": "hora-da-aguia-105-tudo-sobre-o-sao-jose-ec-09-11-2026",
       "name": "HORA DA ÁGUIA #105 | TUDO SOBRE O SÃO JOSÉ EC | 09-11-2026",
@@ -115281,18 +115153,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1280,
+      "unicos": 1281,
       "totais_informados": [
-        1280
+        1281
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
-      "paginas_incluindo_final_vazia": 83,
-      "unicos": 1217,
+      "paginas_incluindo_final_vazia": 82,
+      "unicos": 1215,
       "totais_informados": [
-        1217
+        1215
       ]
     },
     {
@@ -115796,9 +115668,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 41,
-      "unicos": 594,
+      "unicos": 595,
       "totais_informados": [
-        594
+        595
       ]
     },
     {
