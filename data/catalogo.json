@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-18T12:37:37.246609+00:00",
+  "coletado_em": "2026-12-18T21:56:18.600212+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 17,
-        "videos": 126
+        "videos": 127
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -79,7 +79,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 18,
+        "subscribers": 19,
         "videos": 1
       },
       "isPremium": false,
@@ -607,7 +607,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 27,
+        "subscribers": 28,
         "videos": 1
       },
       "isPremium": false,
@@ -1554,6 +1554,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "n1kyJMZp90",
+      "handle": "lance-na-tv-41",
+      "name": "Lance Na TV",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/b8c2419a-8d36-4e67-9a3a-cb92be2b7ff2.jpg",
+      "link": "/watch/n1kyJMZp90",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-14T12:41:46.443963",
+      "scheduledAt": "2026-12-18T21:15:07.806263",
+      "liveStartDate": "2026-12-18T21:15:07.806263",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
     {
       "id": "94pe3w2jga",
       "handle": "equipe-high-speed-brazil-edicao-2026-high-speed-cast-ao-vivo",
@@ -7716,7 +7780,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10591,
+        "views": 10594,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -11492,7 +11556,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4026,
+        "views": 4033,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -28577,7 +28641,7 @@
         "likes": 229,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13010,
+        "views": 13011,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -74833,7 +74897,7 @@
         "views": 270,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 47
+        "messages": 48
       },
       "user": null,
       "isPremium": false,
@@ -74897,7 +74961,7 @@
         "views": 52,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 4
+        "messages": 5
       },
       "user": null,
       "isPremium": false,
@@ -75086,7 +75150,7 @@
         "likes": 4,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1198,
+        "views": 1199,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
@@ -75217,7 +75281,7 @@
         "views": 780,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 159
+        "messages": 160
       },
       "user": null,
       "isPremium": false,
@@ -97300,7 +97364,7 @@
         "dislikes": 5,
         "subscribers": 0,
         "views": 2370,
-        "realtimeViewers": 9,
+        "realtimeViewers": 5,
         "comments": 0,
         "messages": 113
       },
@@ -105724,7 +105788,7 @@
         "likes": 303,
         "dislikes": 0,
         "subscribers": 121,
-        "views": 8028,
+        "views": 8029,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 1291
@@ -110356,7 +110420,7 @@
         "likes": 1,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 49,
+        "views": 1,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -112255,74 +112319,6 @@
       "videoExternalId": null
     },
     {
-      "id": "G156VZ16Yq",
-      "handle": null,
-      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "05:43:20",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
-      "link": "/watch/G156VZ16Yq",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-14T10:32:40.313298",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:17.914553",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 16,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 2,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 147
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "9aNk7oNk2Q",
       "handle": null,
       "name": "🔴B - Dia 2: Finais Open Qualifiers",
@@ -112376,6 +112372,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 4
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "G156VZ16Yq",
+      "handle": null,
+      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "05:43:20",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
+      "link": "/watch/G156VZ16Yq",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-14T10:32:40.313298",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:17.914553",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 16,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 2,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 147
       },
       "user": null,
       "isPremium": false,
@@ -113173,6 +113237,70 @@
       "videoExternalId": null
     },
     {
+      "id": "X7kQEa8kxr",
+      "handle": "lance-na-tv-52",
+      "name": "Lance Na TV",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/ec1810d3-97aa-4cfe-ac1c-b49dd951371c.jpg",
+      "link": "/watch/X7kQEa8kxr",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-18T17:22:41.976594",
+      "scheduledAt": "2027-01-04T21:15:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "bN6LJKykGg",
       "handle": "lance-na-tv-51",
       "name": "Lance Na TV",
@@ -113850,70 +113978,6 @@
       "event": null,
       "createdAt": "2026-12-14T12:49:08.293528",
       "scheduledAt": "2026-12-19T13:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "n1kyJMZp90",
-      "handle": "lance-na-tv-41",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/b8c2419a-8d36-4e67-9a3a-cb92be2b7ff2.jpg",
-      "link": "/watch/n1kyJMZp90",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T12:41:46.443963",
-      "scheduledAt": "2026-12-18T21:15:00",
       "liveStartDate": null,
       "type": 1,
       "isShort": false,
@@ -115153,18 +115217,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1281,
+      "unicos": 1282,
       "totais_informados": [
-        1281
+        1282
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
-      "paginas_incluindo_final_vazia": 82,
-      "unicos": 1215,
+      "paginas_incluindo_final_vazia": 83,
+      "unicos": 1216,
       "totais_informados": [
-        1215
+        1216
       ]
     },
     {
@@ -115173,9 +115237,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 114,
+      "unicos": 115,
       "totais_informados": [
-        114
+        115
       ]
     },
     {
