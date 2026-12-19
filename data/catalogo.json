@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-18T21:56:18.600212+00:00",
+  "coletado_em": "2026-12-19T05:03:09.785099+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -13,7 +13,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 17,
+        "subscribers": 18,
         "videos": 127
       },
       "isPremium": false,
@@ -79,7 +79,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 19,
+        "subscribers": 20,
         "videos": 1
       },
       "isPremium": false,
@@ -739,7 +739,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 19,
+        "subscribers": 20,
         "videos": 1
       },
       "isPremium": false,
@@ -772,8 +772,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 33,
-        "videos": 1
+        "subscribers": 34,
+        "videos": 0
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -838,7 +838,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 35,
+        "subscribers": 36,
         "videos": 1
       },
       "isPremium": false,
@@ -937,7 +937,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 118,
+        "subscribers": 119,
         "videos": 31
       },
       "isPremium": false,
@@ -1465,7 +1465,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 168,
+        "subscribers": 169,
         "videos": 64
       },
       "isPremium": false,
@@ -1498,8 +1498,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 362,
-        "videos": 595
+        "subscribers": 363,
+        "videos": 596
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1531,7 +1531,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 278,
+        "subscribers": 279,
         "videos": 99
       },
       "isPremium": false,
@@ -1554,6 +1554,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "8ykgqzy6b4",
+      "handle": "area-de-box-12h-de-taruma-classic-challenge-amg-cup-copa-joy-hb20-cup-fdelta-old-stock",
+      "name": "🔧 ÁREA DE BOX | 12H de Tarumã, Classic Challenge, AMG Cup, Copa Joy, HB20 Cup, FDelta, Old Stock",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🔧 ÁREA DE BOX | 12H de Tarumã, Classic Challenge, AMG Cup, Copa Joy, HB20 Cup, FDelta, Old Stock\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🔧 ÁREA DE BOX | 12H de Tarumã, Classic Challenge, AMG Cup, Copa Joy, HB20 Cup, FDelta, Old Stock\n\n"
+          }
+        ]
+      },
+      "duration": "01:27:55",
+      "thumbnail": "https://assets.phiztv.com/api-assets/3babfe9d-c69e-42d1-b744-af4ee37fb02b.jpg",
+      "link": "/watch/8ykgqzy6b4",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-18T23:08:02.549334",
+      "scheduledAt": "2026-12-18T23:09:33.472843",
+      "liveStartDate": "2026-12-18T23:09:33.472845",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 1
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
     {
       "id": "n1kyJMZp90",
       "handle": "lance-na-tv-41",
@@ -1603,7 +1667,7 @@
         "views": 0,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 0
+        "messages": 1
       },
       "user": null,
       "isPremium": false,
@@ -1728,7 +1792,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
+        "views": 1,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -7440,7 +7504,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 36,
+        "views": 37,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7780,7 +7844,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10594,
+        "views": 10598,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -10785,7 +10849,7 @@
         "likes": 177,
         "dislikes": 1,
         "subscribers": 13,
-        "views": 10334,
+        "views": 10335,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1074
@@ -11556,7 +11620,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4033,
+        "views": 4040,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -17735,7 +17799,7 @@
         "likes": 123,
         "dislikes": 0,
         "subscribers": 10,
-        "views": 4204,
+        "views": 4208,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 235
@@ -32515,9 +32579,9 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 110,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 54
+        "messages": 56
       },
       "user": null,
       "isPremium": false,
@@ -66004,7 +66068,7 @@
         "likes": 446,
         "dislikes": 0,
         "subscribers": 30,
-        "views": 26317,
+        "views": 26318,
         "realtimeViewers": 0,
         "comments": 6,
         "messages": 1309
@@ -74766,10 +74830,10 @@
         "likes": 29,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 788,
-        "realtimeViewers": 0,
+        "views": 790,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 68
+        "messages": 70
       },
       "user": null,
       "isPremium": false,
@@ -74830,10 +74894,10 @@
         "likes": 13,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 396,
-        "realtimeViewers": 0,
+        "views": 397,
+        "realtimeViewers": 5,
         "comments": 0,
-        "messages": 23
+        "messages": 24
       },
       "user": null,
       "isPremium": false,
@@ -74958,10 +75022,10 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 52,
-        "realtimeViewers": 0,
+        "views": 54,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 5
+        "messages": 6
       },
       "user": null,
       "isPremium": false,
@@ -75022,7 +75086,7 @@
         "likes": 10,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 508,
+        "views": 509,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -75089,7 +75153,7 @@
         "views": 92,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 11
+        "messages": 13
       },
       "user": null,
       "isPremium": false,
@@ -75150,7 +75214,7 @@
         "likes": 4,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1199,
+        "views": 1200,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
@@ -75215,7 +75279,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 571,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 24
       },
@@ -75279,9 +75343,9 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 780,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 160
+        "messages": 162
       },
       "user": null,
       "isPremium": false,
@@ -76358,10 +76422,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 192,
+        "likes": 193,
         "dislikes": 0,
         "subscribers": 22,
-        "views": 3411,
+        "views": 3413,
         "realtimeViewers": 0,
         "comments": 4,
         "messages": 218
@@ -97254,70 +97318,6 @@
       "videoExternalId": null
     },
     {
-      "id": "XeM61aM6mB",
-      "handle": null,
-      "name": "Transmissão ao vivo da Canal Rural",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Canal Rural",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Canal Rural"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/5c491161-fb77-40df-b166-a005b85836e9.png",
-      "link": "/watch/XeM61aM6mB",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bMRpXz",
-        "name": "Canal Rural",
-        "handle": "canal-rural",
-        "image": "https://assets.phiztv.com/api-assets/ac15f169-53d4-4328-9b5f-7d8c0e13c061.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-03-04T10:36:33.177046",
-      "scheduledAt": "2026-03-05T11:35:00",
-      "liveStartDate": "2026-03-04T12:47:34",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 24,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 1064,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 60
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "xQAkdoJjd8",
       "handle": null,
       "name": "Transmissão ao vivo da BR IN TV",
@@ -97363,8 +97363,8 @@
         "likes": 33,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2370,
-        "realtimeViewers": 5,
+        "views": 2371,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 113
       },
@@ -97430,7 +97430,7 @@
         "views": 902,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 62
+        "messages": 63
       },
       "user": null,
       "isPremium": false,
@@ -112319,74 +112319,6 @@
       "videoExternalId": null
     },
     {
-      "id": "9aNk7oNk2Q",
-      "handle": null,
-      "name": "🔴B - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "02:14:11",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
-      "link": "/watch/9aNk7oNk2Q",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-16T16:25:30.52232",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:34.991253",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 6,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 5,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 4
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "G156VZ16Yq",
       "handle": null,
       "name": "🔴 A - Dia 2: Finais Open Qualifiers",
@@ -112440,6 +112372,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 147
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "9aNk7oNk2Q",
+      "handle": null,
+      "name": "🔴B - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "02:14:11",
+      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
+      "link": "/watch/9aNk7oNk2Q",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-16T16:25:30.52232",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:34.991253",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 6,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 5,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 4
       },
       "user": null,
       "isPremium": false,
@@ -115489,10 +115489,10 @@
       "filtro": {
         "channelId": "1gr6bMRpXz"
       },
-      "paginas_incluindo_final_vazia": 2,
-      "unicos": 1,
+      "paginas_incluindo_final_vazia": 1,
+      "unicos": 0,
       "totais_informados": [
-        1
+        0
       ]
     },
     {
@@ -115732,9 +115732,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 41,
-      "unicos": 595,
+      "unicos": 596,
       "totais_informados": [
-        595
+        596
       ]
     },
     {
