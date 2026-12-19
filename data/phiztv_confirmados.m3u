@@ -9,6 +9,9 @@ https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.
 #EXTINF:-1 tvg-id="xaZjMGGpVL" tvg-name="Canal do Criador" tvg-logo="https://assets.phiztv.com/api-assets/9f378433-3281-4a60-a1a3-3b56da6e79fa.png" group-title="Ao vivo",Canal do Criador
 #EXTGRP:Ao vivo
 https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8
+#EXTINF:-1 tvg-id="1gr6bMRpXz" tvg-name="Canal Rural" tvg-logo="https://assets.phiztv.com/api-assets/ac15f169-53d4-4328-9b5f-7d8c0e13c061.png" group-title="Ao vivo",Canal Rural
+#EXTGRP:Ao vivo
+https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8
 #EXTINF:-1 tvg-id="EQz6oy3kqx" tvg-name="Entretendo" tvg-logo="https://assets.phiztv.com/api-assets/78e802c2-c15d-4a69-aee2-924e0b236a64.png" group-title="Ao vivo",Entretendo
 #EXTGRP:Ao vivo
 https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8
