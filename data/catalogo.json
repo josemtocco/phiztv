@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-19T21:14:18.930375+00:00",
+  "coletado_em": "2026-12-20T04:54:40.227060+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -1499,7 +1499,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 363,
-        "videos": 598
+        "videos": 600
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1555,6 +1555,134 @@
   ],
   "videos": [
     {
+      "id": "aMjqvNOk5W",
+      "handle": "12-horas-de-taruma-2026-parte-1-taruma-rs-ao-vivo",
+      "name": "🔴 12 HORAS DE TARUMÃ 2026 | Parte 1 | Tarumã (RS) | Ao Vivo",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🔴 12 HORAS DE TARUMÃ 2026 | Parte 1 | Tarumã (RS) | Ao Vivo\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🔴 12 HORAS DE TARUMÃ 2026 | Parte 1 | Tarumã (RS) | Ao Vivo\n\n"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/ab6e8a0c-b204-4443-a58a-dc67f111b9a1.jpg",
+      "link": "/watch/aMjqvNOk5W",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-20T01:40:47.639344",
+      "scheduledAt": "2026-12-20T01:41:53.597207",
+      "liveStartDate": "2026-12-20T01:41:53.597208",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 1,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 1,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "7Kj5DYg6a1",
+      "handle": "old-stock-race-corrida-2-etapa-final-2026-interlagos-sp-ao-vivo",
+      "name": "🔴 OLD STOCK RACE | Corrida 2 | Etapa Final 2026 | Interlagos (SP) | Ao Vivo",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🔴 OLD STOCK RACE | Corrida 2 | Etapa Final 2026 | Interlagos (SP) | Ao Vivo\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🔴 OLD STOCK RACE | Corrida 2 | Etapa Final 2026 | Interlagos (SP) | Ao Vivo\n\n"
+          }
+        ]
+      },
+      "duration": "00:56:25",
+      "thumbnail": "https://assets.phiztv.com/api-assets/4d6c6bef-9a76-4245-8876-b895763048e1.jpg",
+      "link": "/watch/7Kj5DYg6a1",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-20T00:06:46.857377",
+      "scheduledAt": "2026-12-20T00:07:43.369411",
+      "liveStartDate": "2026-12-20T00:07:43.369412",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": "vjsoofff"
+    },
+    {
       "id": "KJjREaN6dz",
       "handle": "copa-joy-chevrolet-corrida-1-grande-final-2026-interlagos-sp-ao-vivo",
       "name": "🔴 COPA JOY CHEVROLET | Corrida 1 | Grande Final 2026 | Interlagos (SP) | Ao Vivo",
@@ -1572,7 +1700,7 @@
           }
         ]
       },
-      "duration": "00:00:00",
+      "duration": "01:23:59",
       "thumbnail": "https://assets.phiztv.com/api-assets/e227c698-5add-4a67-9d87-55cd61da6e3e.jpg",
       "link": "/watch/KJjREaN6dz",
       "views": 0,
@@ -1595,13 +1723,13 @@
       "liveStartDate": "2026-12-19T20:44:37.210923",
       "type": 1,
       "isShort": false,
-      "status": 12,
+      "status": 13,
       "metrics": {
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 1,
+        "views": 3,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
       },
@@ -1792,8 +1920,8 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 1,
+        "views": 3,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
       },
@@ -7632,7 +7760,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 37,
+        "views": 39,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7824,7 +7952,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 46,
+        "views": 47,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7972,7 +8100,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10607,
+        "views": 10637,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -9729,7 +9857,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2769,
+        "views": 2776,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -10977,7 +11105,7 @@
         "likes": 177,
         "dislikes": 1,
         "subscribers": 13,
-        "views": 10335,
+        "views": 10338,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1074
@@ -11748,7 +11876,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4049,
+        "views": 4065,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -12918,7 +13046,7 @@
         "likes": 91,
         "dislikes": 0,
         "subscribers": 7,
-        "views": 2344,
+        "views": 2345,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 89
@@ -14536,7 +14664,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13388,
+        "views": 13395,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -74958,7 +75086,7 @@
         "likes": 29,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 791,
+        "views": 792,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 71
@@ -75023,7 +75151,7 @@
         "dislikes": 1,
         "subscribers": 0,
         "views": 397,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 24
       },
@@ -75086,8 +75214,8 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 271,
-        "realtimeViewers": 0,
+        "views": 272,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 48
       },
@@ -75151,7 +75279,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 54,
-        "realtimeViewers": 0,
+        "realtimeViewers": 4,
         "comments": 0,
         "messages": 9
       },
@@ -75278,7 +75406,7 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 94,
+        "views": 95,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -75342,8 +75470,8 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1200,
-        "realtimeViewers": 0,
+        "views": 1202,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 25
       },
@@ -75407,7 +75535,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 574,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 24
       },
@@ -97491,8 +97619,8 @@
         "likes": 24,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1064,
-        "realtimeViewers": 2,
+        "views": 1065,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 60
       },
@@ -97555,8 +97683,8 @@
         "likes": 33,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2372,
-        "realtimeViewers": 5,
+        "views": 2373,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 113
       },
@@ -112511,74 +112639,6 @@
       "videoExternalId": null
     },
     {
-      "id": "G156VZ16Yq",
-      "handle": null,
-      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "05:43:20",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
-      "link": "/watch/G156VZ16Yq",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-14T10:32:40.313298",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:17.914553",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 16,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 2,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 147
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "9aNk7oNk2Q",
       "handle": null,
       "name": "🔴B - Dia 2: Finais Open Qualifiers",
@@ -112632,6 +112692,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 4
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "G156VZ16Yq",
+      "handle": null,
+      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "05:43:20",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
+      "link": "/watch/G156VZ16Yq",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-14T10:32:40.313298",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:17.914553",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 16,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 2,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 147
       },
       "user": null,
       "isPremium": false,
@@ -114261,70 +114389,6 @@
       "videoExternalId": null
     },
     {
-      "id": "B0jB2dvjmY",
-      "handle": "transmissao-ao-vivo-da-super-geek",
-      "name": "Transmissão ao vivo da Super Geek",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Transmissão ao vivo da Super Geek",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Transmissão ao vivo da Super Geek"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/5c3797c4-eb7a-4fe6-9709-8badf826dd16.png",
-      "link": "/watch/B0jB2dvjmY",
-      "views": 0,
-      "channel": {
-        "id": "2D5jW3ljMZ",
-        "name": "Super Geek",
-        "handle": "supergeek1597",
-        "image": "https://assets.phiztv.com/api-assets/dba6aef6-2047-4832-b7f0-d505639a935d.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-05-04T08:50:50.826434",
-      "scheduledAt": "2026-05-04T13:43:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 1,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "VZpaB7O6Nv",
       "handle": "transmissao-ao-vivo-da-rede-metropoli",
       "name": "Transmissão ao vivo da Rede Metropoli",
@@ -114368,6 +114432,70 @@
       "status": 11,
       "metrics": {
         "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "B0jB2dvjmY",
+      "handle": "transmissao-ao-vivo-da-super-geek",
+      "name": "Transmissão ao vivo da Super Geek",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Transmissão ao vivo da Super Geek",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Transmissão ao vivo da Super Geek"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/5c3797c4-eb7a-4fe6-9709-8badf826dd16.png",
+      "link": "/watch/B0jB2dvjmY",
+      "views": 0,
+      "channel": {
+        "id": "2D5jW3ljMZ",
+        "name": "Super Geek",
+        "handle": "supergeek1597",
+        "image": "https://assets.phiztv.com/api-assets/dba6aef6-2047-4832-b7f0-d505639a935d.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-05-04T08:50:50.826434",
+      "scheduledAt": "2026-05-04T13:43:00",
+      "liveStartDate": null,
+      "type": 1,
+      "isShort": false,
+      "status": 11,
+      "metrics": {
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
@@ -115345,18 +115473,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1285,
+      "unicos": 1287,
       "totais_informados": [
-        1285
+        1287
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
       "paginas_incluindo_final_vazia": 83,
-      "unicos": 1218,
+      "unicos": 1220,
       "totais_informados": [
-        1218
+        1220
       ]
     },
     {
@@ -115860,9 +115988,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 41,
-      "unicos": 598,
+      "unicos": 600,
       "totais_informados": [
-        598
+        600
       ]
     },
     {
