@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-20T21:32:04.796793+00:00",
+  "coletado_em": "2026-12-21T05:30:04.019595+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -1572,7 +1572,7 @@
           }
         ]
       },
-      "duration": "01:40:47",
+      "duration": "01:40:40",
       "thumbnail": "https://assets.phiztv.com/api-assets/324e842d-f2f0-4377-b400-581d6fd568f4.jpg",
       "link": "/watch/yo69zd5jAe",
       "views": 0,
@@ -8292,7 +8292,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10647,
+        "views": 10653,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -8603,7 +8603,7 @@
         "likes": 10,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 472,
+        "views": 473,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 46
@@ -12068,7 +12068,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4078,
+        "views": 4086,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -31762,7 +31762,7 @@
         "likes": 220,
         "dislikes": 1,
         "subscribers": 15,
-        "views": 10336,
+        "views": 10337,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1553
@@ -33027,7 +33027,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 112,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 57
       },
@@ -51003,7 +51003,7 @@
         "likes": 236,
         "dislikes": 1,
         "subscribers": 18,
-        "views": 12807,
+        "views": 12808,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1804
@@ -67125,10 +67125,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 177,
+        "likes": 178,
         "dislikes": 0,
         "subscribers": 22,
-        "views": 5737,
+        "views": 5738,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 289
@@ -67574,10 +67574,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 76,
+        "likes": 77,
         "dislikes": 0,
         "subscribers": 8,
-        "views": 1596,
+        "views": 1597,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 12
@@ -68394,7 +68394,7 @@
         "likes": 157,
         "dislikes": 0,
         "subscribers": 16,
-        "views": 4082,
+        "views": 4083,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 122
@@ -75278,7 +75278,7 @@
         "likes": 29,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 794,
+        "views": 795,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 71
@@ -75470,8 +75470,8 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 55,
-        "realtimeViewers": 5,
+        "views": 56,
+        "realtimeViewers": 12,
         "comments": 0,
         "messages": 9
       },
@@ -97811,7 +97811,7 @@
         "likes": 24,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1066,
+        "views": 1067,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 60
@@ -105502,7 +105502,7 @@
         "likes": 496,
         "dislikes": 4,
         "subscribers": 192,
-        "views": 21967,
+        "views": 21968,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 2223
@@ -115632,23 +115632,6 @@
           "durationOfEvent": "[duration_of_event]"
         }
       ]
-    },
-    {
-      "id": "seuov5Tabc",
-      "title": "Counter-Strike 2",
-      "url": "#",
-      "icon": "https://assets.phiztv.com/api-assets/ab2e16f4-3050-4904-a074-ee11a3ebe367.png",
-      "subItems": [
-        {
-          "id": "MbN6LLN6Gg",
-          "title": "Copa do Brasil de CS2 ",
-          "icon": "Event",
-          "url": "/event/cs-copa-de-brasil-fase-eliminatoria",
-          "description": "Fase Eliminatória",
-          "dateOfEvent": "2025-12-20T15:00:00Z",
-          "durationOfEvent": "[duration_of_event]"
-        }
-      ]
     }
   ],
   "paginacao": [
@@ -117327,28 +117310,6 @@
       "unicos": 1,
       "totais_informados": [
         1
-      ]
-    },
-    {
-      "endpoint": "videos/all",
-      "filtro": {
-        "categoryId": "seuov5Tabc"
-      },
-      "paginas_incluindo_final_vazia": 1,
-      "unicos": 0,
-      "totais_informados": [
-        0
-      ]
-    },
-    {
-      "endpoint": "videos/all",
-      "filtro": {
-        "eventId": "MbN6LLN6Gg"
-      },
-      "paginas_incluindo_final_vazia": 2,
-      "unicos": 4,
-      "totais_informados": [
-        4
       ]
     },
     {
