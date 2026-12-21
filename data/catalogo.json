@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-21T05:30:04.019595+00:00",
+  "coletado_em": "2026-12-21T15:02:20.922573+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 18,
-        "videos": 126
+        "videos": 125
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -2049,70 +2049,6 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 1
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "n1kyJMZp90",
-      "handle": "lance-na-tv-41",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/b8c2419a-8d36-4e67-9a3a-cb92be2b7ff2.jpg",
-      "link": "/watch/n1kyJMZp90",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T12:41:46.443963",
-      "scheduledAt": "2026-12-18T21:15:07.806263",
-      "liveStartDate": "2026-12-18T21:15:07.806263",
-      "type": 1,
-      "isShort": false,
-      "status": 12,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 5,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -7952,7 +7888,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 39,
+        "views": 40,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8292,7 +8228,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10653,
+        "views": 10659,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -9027,7 +8963,7 @@
         "likes": 107,
         "dislikes": 0,
         "subscribers": 8,
-        "views": 3952,
+        "views": 3953,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 385
@@ -12068,7 +12004,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4086,
+        "views": 4092,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -33026,8 +32962,8 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 112,
-        "realtimeViewers": 1,
+        "views": 113,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 57
       },
@@ -75471,7 +75407,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 56,
-        "realtimeViewers": 12,
+        "realtimeViewers": 4,
         "comments": 0,
         "messages": 9
       },
@@ -75662,7 +75598,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1205,
+        "views": 1206,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
@@ -75790,7 +75726,7 @@
         "likes": 16,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 781,
+        "views": 782,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 162
@@ -88403,7 +88339,7 @@
         "likes": 289,
         "dislikes": 0,
         "subscribers": 17,
-        "views": 10830,
+        "views": 10834,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1097
@@ -107566,7 +107502,7 @@
         "likes": 187,
         "dislikes": 1,
         "subscribers": 86,
-        "views": 4626,
+        "views": 4627,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 658
@@ -112831,74 +112767,6 @@
       "videoExternalId": null
     },
     {
-      "id": "9aNk7oNk2Q",
-      "handle": null,
-      "name": "🔴B - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "02:14:11",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
-      "link": "/watch/9aNk7oNk2Q",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-16T16:25:30.52232",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:34.991253",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 6,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 5,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 4
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "G156VZ16Yq",
       "handle": null,
       "name": "🔴 A - Dia 2: Finais Open Qualifiers",
@@ -112952,6 +112820,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 147
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "9aNk7oNk2Q",
+      "handle": null,
+      "name": "🔴B - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "02:14:11",
+      "thumbnail": "https://assets.phiztv.com/api-assets/e6f119ed-22e4-4e1a-9e8b-0299ad015810.jpg",
+      "link": "/watch/9aNk7oNk2Q",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-16T16:25:30.52232",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:34.991253",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 6,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 5,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 4
       },
       "user": null,
       "isPremium": false,
@@ -115648,18 +115584,18 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1290,
+      "unicos": 1289,
       "totais_informados": [
-        1290
+        1289
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
       "paginas_incluindo_final_vazia": 83,
-      "unicos": 1223,
+      "unicos": 1222,
       "totais_informados": [
-        1223
+        1222
       ]
     },
     {
@@ -115668,9 +115604,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 115,
+      "unicos": 114,
       "totais_informados": [
-        115
+        114
       ]
     },
     {

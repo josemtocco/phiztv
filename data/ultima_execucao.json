@@ -1,98 +1,16 @@
 {
-  "data": "2026-12-21T05:30:21.637177+00:00",
+  "data": "2026-12-21T15:02:44.779074+00:00",
   "coleta_completa": true,
   "protecao_apagao": false,
   "totais": {
-    "tocando": 14
+    "tocando": 13,
+    "inativo": 1
   },
   "canais_catalogados": 47,
-  "conteudos_catalogados": 1305,
-  "transmissoes_ativas_catalogadas": 14,
+  "conteudos_catalogados": 1304,
+  "transmissoes_ativas_catalogadas": 13,
   "removidos": [],
   "testes": [
-    {
-      "id": "xQAkdxxkd8",
-      "name": "Lance Rural",
-      "logo": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-      "video_id": "n1kyJMZp90",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/n1kyJMZp90",
-      "attempts": [
-        {
-          "url": "https://77cdn-global.phiztv.com/live/7f47d5de-18e2-470b-ad54-67252f61b020/index.m3u8",
-          "status": "tocando",
-          "frames": 218,
-          "returncode": 0,
-          "duracao_teste_s": 8,
-          "tempo_real_s": 2.5,
-          "codecs": [
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 640,
-              "height": 360
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 854,
-              "height": 480
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1280,
-              "height": 720
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1920,
-              "height": 1080
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1920,
-              "height": 1080
-            }
-          ],
-          "erro": "[h264 @ 0x56436cdd05c0] no frame!\n[NULL @ 0x56436d675680] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] no frame!\n[NULL @ 0x56436c503280] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] no frame!\n[NULL @ 0x56436cad3e00] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] no frame!\n[NULL @ 0x56436d0a4a40] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] no frame!\n[NULL @ 0x56436d675680] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] no frame!\n[NULL @ 0x56436c503280] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] no frame!\n[NULL @ 0x56436cad3e00] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] no frame!\n[NULL @ 0x56436d0a4a40] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] no frame!\n[NULL @ 0x56436d675680] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] no frame!\n[NULL @ 0x56436c503280] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] no frame!\n[NULL @ 0x56436cad3e00] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] no frame!\n[NULL @ 0x56436d0a4a40] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] no frame!\n[NULL @ 0x56436d675680] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] no frame!\n[NULL @ 0x56436c503280] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] non-existing PPS 0 referenced\n[h264 @ 0x56436c22ed40] no frame!\n[NULL @ 0x56436cad3e00] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] non-existing PPS 0 referenced\n[h264 @ 0x56436c7ff980] no frame!\n[NULL @ 0x56436d0a4a40] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] non-existing PPS 0 referenced\n[h264 @ 0x56436cdd05c0] no frame!\n[NULL @ 0x56436d675680] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] non-existing PPS 0 referenced\n[h264 @ 0x56436d3a1200] no frame!\n[h264 @ 0x56436dc79200] co located POCs unavailable\n"
-        }
-      ],
-      "url": "https://77cdn-global.phiztv.com/live/7f47d5de-18e2-470b-ad54-67252f61b020/index.m3u8",
-      "status": "tocando"
-    },
     {
       "id": "N516NlNkgM",
       "name": "Rede Mais Família",
@@ -107,7 +25,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 3.0,
+          "tempo_real_s": 4.17,
           "codecs": [
             {
               "codec_type": "audio",
@@ -190,7 +108,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.44,
+          "tempo_real_s": 3.18,
           "codecs": [
             {
               "codec_type": "audio",
@@ -261,7 +179,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.43,
+          "tempo_real_s": 3.02,
           "codecs": [
             {
               "codec_type": "audio",
@@ -332,7 +250,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.41,
+          "tempo_real_s": 2.78,
           "codecs": [
             {
               "codec_type": "audio",
@@ -383,7 +301,7 @@
               "height": 1080
             }
           ],
-          "erro": ""
+          "erro": "40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 179 >= 179\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 182 >= 182\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 185 >= 185\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 188 >= 188\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 191 >= 191\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 194 >= 194\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 197 >= 197\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 200 >= 200\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 203 >= 203\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 206 >= 206\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 209 >= 209\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 212 >= 212\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 215 >= 215\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 218 >= 218\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 221 >= 221\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 224 >= 224\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 227 >= 227\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 230 >= 230\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 233 >= 233\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 236 >= 236\n[null @ 0x55631167f040] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 239 >= 239\n"
         }
       ],
       "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
@@ -400,10 +318,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 177,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.82,
+          "tempo_real_s": 2.6,
           "codecs": [
             {
               "codec_type": "audio",
@@ -474,78 +392,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.4,
-          "codecs": [
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 640,
-              "height": 360
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 854,
-              "height": 480
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1280,
-              "height": 720
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1920,
-              "height": 1080
-            }
-          ],
-          "erro": "80] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 157 >= 157\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 162 >= 162\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 165 >= 165\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 168 >= 168\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 170 >= 170\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 173 >= 173\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 176 >= 176\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 181 >= 181\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 184 >= 184\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 192 >= 192\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 200 >= 200\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 206 >= 206\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 209 >= 209\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 214 >= 214\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 217 >= 217\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 222 >= 222\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 225 >= 225\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 228 >= 228\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 230 >= 230\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 233 >= 233\n[null @ 0x55f673111080] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 236 >= 236\n"
-        }
-      ],
-      "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
-      "status": "tocando"
-    },
-    {
-      "id": "xdYkrNKkZD",
-      "name": "So Western",
-      "logo": "https://assets.phiztv.com/api-assets/850ed1c8-fee0-4886-837e-0f58d22bf55b.png",
-      "video_id": "ra6lJBEkgL",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/ra6lJBEkgL",
-      "attempts": [
-        {
-          "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
-          "status": "tocando",
-          "frames": 239,
-          "returncode": 0,
-          "duracao_teste_s": 8,
-          "tempo_real_s": 1.82,
+          "tempo_real_s": 3.08,
           "codecs": [
             {
               "codec_type": "audio",
@@ -599,6 +446,77 @@
           "erro": ""
         }
       ],
+      "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
+      "status": "tocando"
+    },
+    {
+      "id": "xdYkrNKkZD",
+      "name": "So Western",
+      "logo": "https://assets.phiztv.com/api-assets/850ed1c8-fee0-4886-837e-0f58d22bf55b.png",
+      "video_id": "ra6lJBEkgL",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/ra6lJBEkgL",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 3.3,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 0,
+              "height": 0
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 0,
+              "height": 0
+            }
+          ],
+          "erro": ""
+        }
+      ],
       "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
       "status": "tocando"
     },
@@ -616,7 +534,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.64,
+          "tempo_real_s": 2.45,
           "codecs": [
             {
               "codec_type": "audio",
@@ -687,7 +605,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.3,
+          "tempo_real_s": 2.6,
           "codecs": [
             {
               "codec_type": "audio",
@@ -758,7 +676,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.41,
+          "tempo_real_s": 3.01,
           "codecs": [
             {
               "codec_type": "audio",
@@ -826,10 +744,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
           "status": "tocando",
-          "frames": 476,
+          "frames": 477,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.3,
+          "tempo_real_s": 2.32,
           "codecs": [
             {
               "codec_type": "audio",
@@ -880,7 +798,7 @@
               "height": 1080
             }
           ],
-          "erro": "c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 411 >= 411\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 414 >= 414\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 417 >= 417\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 421 >= 421\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 424 >= 424\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 427 >= 427\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 430 >= 430\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 433 >= 433\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 436 >= 436\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 440 >= 440\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 443 >= 443\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 446 >= 446\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 449 >= 449\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 452 >= 452\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 455 >= 455\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 462 >= 462\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 465 >= 465\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 468 >= 468\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 471 >= 471\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 474 >= 474\n[null @ 0x557442ca0bc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 477 >= 477\n"
+          "erro": "c0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 405 >= 405\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 408 >= 408\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 412 >= 412\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 414 >= 414\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 417 >= 417\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 420 >= 420\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 424 >= 424\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 427 >= 427\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 430 >= 430\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 433 >= 433\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 439 >= 439\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 446 >= 446\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 449 >= 449\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 452 >= 452\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 455 >= 455\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 458 >= 458\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 465 >= 465\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 468 >= 468\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 471 >= 471\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 474 >= 474\n[null @ 0x55caa6789dc0] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 477 >= 477\n"
         }
       ],
       "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
@@ -897,10 +815,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.88,
+          "tempo_real_s": 3.09,
           "codecs": [
             {
               "codec_type": "audio",
@@ -968,10 +886,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
           "status": "tocando",
-          "frames": 480,
+          "frames": 406,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.65,
+          "tempo_real_s": 2.77,
           "codecs": [
             {
               "codec_type": "audio",
@@ -1027,6 +945,20 @@
       ],
       "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
       "status": "tocando"
+    },
+    {
+      "id": "xQAkdxxkd8",
+      "name": "Lance Rural",
+      "logo": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+      "video_id": "n1kyJMZp90",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/n1kyJMZp90",
+      "attempts": [],
+      "url": "https://77cdn-global.phiztv.com/live/7f47d5de-18e2-470b-ad54-67252f61b020/index.m3u8",
+      "status": "inativo",
+      "failures": 0,
+      "last_ok": "2026-12-21T05:30:21.637115+00:00",
+      "erro": "Sem transmissão ativa na coleta completa"
     }
   ],
   "observacao": "Decodificação por amostra; não comprova estabilidade prolongada nem reprodução na TV do usuário."
