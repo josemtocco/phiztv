@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-22T13:55:41.664116+00:00",
+  "coletado_em": "2026-12-22T23:01:38.797065+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 64,
+        "subscribers": 65,
         "videos": 1
       },
       "isPremium": false,
@@ -607,7 +607,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 28,
+        "subscribers": 29,
         "videos": 1
       },
       "isPremium": false,
@@ -673,7 +673,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 21,
+        "subscribers": 22,
         "videos": 1
       },
       "isPremium": false,
@@ -1498,8 +1498,8 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 363,
-        "videos": 604
+        "subscribers": 364,
+        "videos": 605
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1555,6 +1555,70 @@
   ],
   "videos": [
     {
+      "id": "aZjMOw4pVL",
+      "handle": "lance-na-tv-43",
+      "name": "Lance Na TV",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/71ceed3a-8024-4d8c-882e-8a4819f982c3.jpg",
+      "link": "/watch/aZjMOw4pVL",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-14T13:21:51.446264",
+      "scheduledAt": "2026-12-22T22:45:08.161278",
+      "liveStartDate": "2026-12-22T22:45:08.161278",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "VwkvwzKpnJ",
       "handle": "especial-turismo-1-4br-2026-com-wilton-pena-rodrigo-moreno-e-gabriel-sano-entusiastas-sobre-rodas",
       "name": "ESPECIAL TURISMO 1.4BR 2026 COM WILTON PENA, RODRIGO MORENO E GABRIEL SANO | Entusiastas Sobre Rodas",
@@ -1597,10 +1661,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
+        "views": 3,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -1728,7 +1792,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 4,
+        "views": 6,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -1789,10 +1853,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 2,
+        "views": 4,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -1853,10 +1917,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
+        "views": 1,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -7952,7 +8016,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 41,
+        "views": 42,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8292,7 +8356,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10674,
+        "views": 10682,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -12068,7 +12132,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4108,
+        "views": 4116,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -12463,7 +12527,7 @@
         "likes": 36,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 438,
+        "views": 439,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 304
@@ -14856,7 +14920,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13401,
+        "views": 13403,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -16394,7 +16458,7 @@
         "likes": 27,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 408,
+        "views": 409,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 230
@@ -18244,7 +18308,7 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 123,
+        "likes": 124,
         "dislikes": 0,
         "subscribers": 10,
         "views": 4210,
@@ -33026,10 +33090,10 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 116,
-        "realtimeViewers": 0,
+        "views": 117,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 58
+        "messages": 60
       },
       "user": null,
       "isPremium": false,
@@ -36016,7 +36080,7 @@
         "likes": 257,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 13084,
+        "views": 13085,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1914
@@ -66760,7 +66824,7 @@
         "likes": 143,
         "dislikes": 0,
         "subscribers": 24,
-        "views": 3607,
+        "views": 3608,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 278
@@ -67041,7 +67105,7 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 113,
+        "likes": 114,
         "dislikes": 0,
         "subscribers": 6,
         "views": 2670,
@@ -72362,7 +72426,7 @@
         "likes": 11,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 554,
+        "views": 558,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 13
@@ -75278,10 +75342,10 @@
         "likes": 29,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 797,
-        "realtimeViewers": 0,
+        "views": 798,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 74
+        "messages": 75
       },
       "user": null,
       "isPremium": false,
@@ -75342,8 +75406,8 @@
         "likes": 13,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 398,
-        "realtimeViewers": 0,
+        "views": 399,
+        "realtimeViewers": 2,
         "comments": 0,
         "messages": 24
       },
@@ -75407,7 +75471,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 275,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 49
       },
@@ -75470,8 +75534,8 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 57,
-        "realtimeViewers": 0,
+        "views": 58,
+        "realtimeViewers": 2,
         "comments": 0,
         "messages": 9
       },
@@ -75534,8 +75598,8 @@
         "likes": 10,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 517,
-        "realtimeViewers": 0,
+        "views": 518,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 16
       },
@@ -75598,8 +75662,8 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 97,
-        "realtimeViewers": 18,
+        "views": 98,
+        "realtimeViewers": 5,
         "comments": 0,
         "messages": 14
       },
@@ -75662,8 +75726,8 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1208,
-        "realtimeViewers": 0,
+        "views": 1209,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 25
       },
@@ -75727,9 +75791,9 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 577,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 24
+        "messages": 25
       },
       "user": null,
       "isPremium": false,
@@ -75791,9 +75855,9 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 785,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
-        "messages": 162
+        "messages": 163
       },
       "user": null,
       "isPremium": false,
@@ -97808,11 +97872,11 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 24,
+        "likes": 25,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1068,
-        "realtimeViewers": 0,
+        "views": 1069,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 60
       },
@@ -101896,7 +101960,7 @@
         "likes": 611,
         "dislikes": 1,
         "subscribers": 47,
-        "views": 27705,
+        "views": 27710,
         "realtimeViewers": 0,
         "comments": 12,
         "messages": 3163
@@ -114325,32 +114389,32 @@
       "videoExternalId": null
     },
     {
-      "id": "aZjMOw4pVL",
-      "handle": "lance-na-tv-43",
-      "name": "Lance Na TV",
+      "id": "4l6JyX0prq",
+      "handle": "alucinados-por-velocidade-12h-taruma-amg-cup-copa-joy-fdelta-hb20cup-osr-classicchallenge",
+      "name": "ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge",
       "description": {
         "blocks": [
           {
             "type": "paragraph",
             "content": [
               {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "text": "\\n\\n🏎️ ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge\\n\\n",
                 "type": "text"
               }
             ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+            "contentHTML": "\n\n🏎️ ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge\n\n"
           }
         ]
       },
       "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/71ceed3a-8024-4d8c-882e-8a4819f982c3.jpg",
-      "link": "/watch/aZjMOw4pVL",
+      "thumbnail": "https://assets.phiztv.com/api-assets/0a9a10bc-74e8-42d3-977f-7ec1b4e64e80.jpg",
+      "link": "/watch/4l6JyX0prq",
       "views": 0,
       "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
         "isPremium": false,
         "adNetworkPropertyId": null,
         "adsEnabled": true,
@@ -114360,8 +114424,8 @@
         }
       },
       "event": null,
-      "createdAt": "2026-12-14T13:21:51.446264",
-      "scheduledAt": "2026-12-22T22:45:00",
+      "createdAt": "2026-12-22T22:59:26.796395",
+      "scheduledAt": "2026-12-22T23:00:00",
       "liveStartDate": null,
       "type": 1,
       "isShort": false,
@@ -115583,19 +115647,19 @@
     {
       "endpoint": "videos/all",
       "filtro": {},
-      "paginas_incluindo_final_vazia": 87,
-      "unicos": 1290,
+      "paginas_incluindo_final_vazia": 88,
+      "unicos": 1291,
       "totais_informados": [
-        1290
+        1291
       ]
     },
     {
       "endpoint": "videos/live",
       "filtro": {},
       "paginas_incluindo_final_vazia": 83,
-      "unicos": 1222,
+      "unicos": 1223,
       "totais_informados": [
-        1222
+        1223
       ]
     },
     {
@@ -115604,9 +115668,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 114,
+      "unicos": 115,
       "totais_informados": [
-        114
+        115
       ]
     },
     {

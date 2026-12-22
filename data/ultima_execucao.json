@@ -1,16 +1,98 @@
 {
-  "data": "2026-12-22T13:56:05.045439+00:00",
+  "data": "2026-12-22T23:02:08.513833+00:00",
   "coleta_completa": true,
   "protecao_apagao": false,
   "totais": {
-    "tocando": 13,
-    "inativo": 1
+    "tocando": 14
   },
   "canais_catalogados": 47,
-  "conteudos_catalogados": 1304,
-  "transmissoes_ativas_catalogadas": 13,
+  "conteudos_catalogados": 1305,
+  "transmissoes_ativas_catalogadas": 14,
   "removidos": [],
   "testes": [
+    {
+      "id": "xQAkdxxkd8",
+      "name": "Lance Rural",
+      "logo": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+      "video_id": "aZjMOw4pVL",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/aZjMOw4pVL",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/ed3d64c5-eb47-4823-ae8e-36029d837582/index.m3u8",
+          "status": "tocando",
+          "frames": 234,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 4.59,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": "264 @ 0x55d6eb269d80] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] no frame!\n[NULL @ 0x55d6eb839840] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] no frame!\n[NULL @ 0x55d6ea6c7180] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] no frame!\n[NULL @ 0x55d6eac97dc0] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] no frame!\n[NULL @ 0x55d6ea6f5180] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] no frame!\n[NULL @ 0x55d6eb839840] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] no frame!\n[NULL @ 0x55d6ea6c7180] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] no frame!\n[NULL @ 0x55d6eac97dc0] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] no frame!\n[NULL @ 0x55d6ea6f5180] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] no frame!\n[NULL @ 0x55d6eb839840] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] no frame!\n[NULL @ 0x55d6ea6c7180] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] no frame!\n[NULL @ 0x55d6eac97dc0] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] no frame!\n[NULL @ 0x55d6ea6f5180] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] no frame!\n[NULL @ 0x55d6eb839840] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] no frame!\n[NULL @ 0x55d6ea6c7180] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea3f2c40] no frame!\n[NULL @ 0x55d6eac97dc0] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] non-existing PPS 0 referenced\n[h264 @ 0x55d6ea9c3940] no frame!\n[NULL @ 0x55d6ea6f5180] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb269d80] no frame!\n[NULL @ 0x55d6eb839840] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] non-existing PPS 0 referenced\n[h264 @ 0x55d6eb565400] no frame!\n"
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/ed3d64c5-eb47-4823-ae8e-36029d837582/index.m3u8",
+      "status": "tocando"
+    },
     {
       "id": "N516NlNkgM",
       "name": "Rede Mais Família",
@@ -25,7 +107,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 4.21,
+          "tempo_real_s": 5.53,
           "codecs": [
             {
               "codec_type": "audio",
@@ -108,7 +190,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 3.23,
+          "tempo_real_s": 3.7,
           "codecs": [
             {
               "codec_type": "audio",
@@ -176,10 +258,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 3.07,
+          "tempo_real_s": 3.03,
           "codecs": [
             {
               "codec_type": "audio",
@@ -247,10 +329,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.67,
+          "tempo_real_s": 4.27,
           "codecs": [
             {
               "codec_type": "audio",
@@ -321,7 +403,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 3.13,
+          "tempo_real_s": 3.42,
           "codecs": [
             {
               "codec_type": "audio",
@@ -392,7 +474,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.87,
+          "tempo_real_s": 3.28,
           "codecs": [
             {
               "codec_type": "audio",
@@ -460,10 +542,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.88,
+          "tempo_real_s": 3.55,
           "codecs": [
             {
               "codec_type": "audio",
@@ -531,10 +613,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.66,
+          "tempo_real_s": 3.12,
           "codecs": [
             {
               "codec_type": "audio",
@@ -605,7 +687,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.52,
+          "tempo_real_s": 3.57,
           "codecs": [
             {
               "codec_type": "audio",
@@ -676,7 +758,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 3.11,
+          "tempo_real_s": 3.69,
           "codecs": [
             {
               "codec_type": "audio",
@@ -744,10 +826,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
           "status": "tocando",
-          "frames": 477,
+          "frames": 472,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.45,
+          "tempo_real_s": 3.3,
           "codecs": [
             {
               "codec_type": "audio",
@@ -818,7 +900,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.34,
+          "tempo_real_s": 3.67,
           "codecs": [
             {
               "codec_type": "audio",
@@ -886,10 +968,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
           "status": "tocando",
-          "frames": 405,
+          "frames": 399,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.09,
+          "tempo_real_s": 3.35,
           "codecs": [
             {
               "codec_type": "audio",
@@ -945,20 +1027,6 @@
       ],
       "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
       "status": "tocando"
-    },
-    {
-      "id": "xQAkdxxkd8",
-      "name": "Lance Rural",
-      "logo": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-      "video_id": "n1kyJMZp90",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/n1kyJMZp90",
-      "attempts": [],
-      "url": "https://77cdn-global.phiztv.com/live/7f47d5de-18e2-470b-ad54-67252f61b020/index.m3u8",
-      "status": "inativo",
-      "failures": 2,
-      "last_ok": "2026-12-21T05:30:21.637115+00:00",
-      "erro": "Sem transmissão ativa na coleta completa"
     }
   ],
   "observacao": "Decodificação por amostra; não comprova estabilidade prolongada nem reprodução na TV do usuário."
