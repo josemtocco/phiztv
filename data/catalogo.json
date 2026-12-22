@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-21T15:02:20.922573+00:00",
+  "coletado_em": "2026-12-22T00:30:33.302428+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 18,
-        "videos": 125
+        "videos": 124
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1499,7 +1499,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 363,
-        "videos": 603
+        "videos": 604
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -1554,6 +1554,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "VwkvwzKpnJ",
+      "handle": "especial-turismo-1-4br-2026-com-wilton-pena-rodrigo-moreno-e-gabriel-sano-entusiastas-sobre-rodas",
+      "name": "ESPECIAL TURISMO 1.4BR 2026 COM WILTON PENA, RODRIGO MORENO E GABRIEL SANO | Entusiastas Sobre Rodas",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\nESPECIAL TURISMO 1.4BR 2026 COM WILTON PENA, RODRIGO MORENO E GABRIEL SANO | Entusiastas Sobre Rodas\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\nESPECIAL TURISMO 1.4BR 2026 COM WILTON PENA, RODRIGO MORENO E GABRIEL SANO | Entusiastas Sobre Rodas\n\n"
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/13c24935-b057-4b85-9921-ff25a7a1657e.jpg",
+      "link": "/watch/VwkvwzKpnJ",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-21T22:55:49.992858",
+      "scheduledAt": "2026-12-21T22:56:27.130345",
+      "liveStartDate": "2026-12-21T22:56:27.130347",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
     {
       "id": "yo69zd5jAe",
       "handle": "copa-joy-chevrolet-corrida-2-grande-final-2026-interlagos-sp-ao-vivo",
@@ -8228,7 +8292,7 @@
         "likes": 191,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10659,
+        "views": 10667,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -12004,7 +12068,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4092,
+        "views": 4099,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -14792,7 +14856,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13398,
+        "views": 13399,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -18183,7 +18247,7 @@
         "likes": 123,
         "dislikes": 0,
         "subscribers": 10,
-        "views": 4208,
+        "views": 4209,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 235
@@ -26501,7 +26565,7 @@
         "likes": 180,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10069,
+        "views": 10071,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 676
@@ -29005,7 +29069,7 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 1,
-        "views": 348,
+        "views": 349,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -32962,7 +33026,7 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 113,
+        "views": 116,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 57
@@ -35952,7 +36016,7 @@
         "likes": 257,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 13082,
+        "views": 13083,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1914
@@ -58940,7 +59004,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 4,
+        "views": 5,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1
@@ -75217,7 +75281,7 @@
         "views": 795,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 71
+        "messages": 72
       },
       "user": null,
       "isPremium": false,
@@ -75407,7 +75471,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 56,
-        "realtimeViewers": 4,
+        "realtimeViewers": 7,
         "comments": 0,
         "messages": 9
       },
@@ -75535,7 +75599,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 96,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 14
       },
@@ -105438,7 +105502,7 @@
         "likes": 496,
         "dislikes": 4,
         "subscribers": 192,
-        "views": 21968,
+        "views": 21969,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 2223
@@ -106236,7 +106300,7 @@
         "likes": 303,
         "dislikes": 0,
         "subscribers": 121,
-        "views": 8029,
+        "views": 8030,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 1291
@@ -112767,74 +112831,6 @@
       "videoExternalId": null
     },
     {
-      "id": "G156VZ16Yq",
-      "handle": null,
-      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
-          }
-        ]
-      },
-      "duration": "05:43:20",
-      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
-      "link": "/watch/G156VZ16Yq",
-      "views": 0,
-      "channel": {
-        "id": "1gr6bXxkXz",
-        "name": "Cajunto CS2",
-        "handle": "cajuntoCS2",
-        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": {
-        "id": "xdYkrNKkZD",
-        "name": "Copa do Brasil de CS2 ",
-        "type": 0
-      },
-      "createdAt": "2025-11-14T10:32:40.313298",
-      "scheduledAt": "2025-11-16T19:43:00",
-      "liveStartDate": "2025-11-16T19:43:17.914553",
-      "type": 1,
-      "isShort": false,
-      "status": 13,
-      "metrics": {
-        "likes": 16,
-        "dislikes": 1,
-        "subscribers": 0,
-        "views": 2,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 147
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "9aNk7oNk2Q",
       "handle": null,
       "name": "🔴B - Dia 2: Finais Open Qualifiers",
@@ -112888,6 +112884,74 @@
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 4
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
+      "id": "G156VZ16Yq",
+      "handle": null,
+      "name": "🔴 A - Dia 2: Finais Open Qualifiers",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Chegamos ao Dia 2 do Open Qualifiers da América do Sul! Hoje descobriremos quais equipes garantem suas vagas no torneio Satellite. A tensão está no ar e só os melhores avançam no CS2!"
+          }
+        ]
+      },
+      "duration": "05:43:20",
+      "thumbnail": "https://assets.phiztv.com/api-assets/7ab3f7d1-9338-4a13-906a-7a81e771ffb1.jpg",
+      "link": "/watch/G156VZ16Yq",
+      "views": 0,
+      "channel": {
+        "id": "1gr6bXxkXz",
+        "name": "Cajunto CS2",
+        "handle": "cajuntoCS2",
+        "image": "https://assets.phiztv.com/api-assets/026f8420-5ec2-4cac-b1c4-80e06277b098.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": {
+        "id": "xdYkrNKkZD",
+        "name": "Copa do Brasil de CS2 ",
+        "type": 0
+      },
+      "createdAt": "2025-11-14T10:32:40.313298",
+      "scheduledAt": "2025-11-16T19:43:00",
+      "liveStartDate": "2025-11-16T19:43:17.914553",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 16,
+        "dislikes": 1,
+        "subscribers": 0,
+        "views": 2,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 147
       },
       "user": null,
       "isPremium": false,
@@ -114325,70 +114389,6 @@
       "videoExternalId": null
     },
     {
-      "id": "Pap8E0r6mW",
-      "handle": "lance-na-tv-42",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/8aaaa2bb-9e50-43c9-b5d1-e64a3541a22e.jpg",
-      "link": "/watch/Pap8E0r6mW",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T12:54:41.383141",
-      "scheduledAt": "2026-12-21T21:15:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "eM611AD6mB",
       "handle": "hora-da-aguia-105-tudo-sobre-o-sao-jose-ec-09-11-2026",
       "name": "HORA DA ÁGUIA #105 | TUDO SOBRE O SÃO JOSÉ EC | 09-11-2026",
@@ -115584,9 +115584,9 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 87,
-      "unicos": 1289,
+      "unicos": 1290,
       "totais_informados": [
-        1289
+        1290
       ]
     },
     {
@@ -116099,9 +116099,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 42,
-      "unicos": 603,
+      "unicos": 604,
       "totais_informados": [
-        603
+        604
       ]
     },
     {
