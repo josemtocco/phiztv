@@ -1,29 +1,16 @@
 {
-  "data": "2026-12-22T00:30:45.519860+00:00",
+  "data": "2026-12-22T13:56:05.045439+00:00",
   "coleta_completa": true,
   "protecao_apagao": false,
   "totais": {
-    "inconclusivo": 1,
     "tocando": 13,
     "inativo": 1
   },
   "canais_catalogados": 47,
   "conteudos_catalogados": 1304,
-  "transmissoes_ativas_catalogadas": 14,
+  "transmissoes_ativas_catalogadas": 13,
   "removidos": [],
   "testes": [
-    {
-      "id": "MbN6LYJjGg",
-      "name": "High Speed TV",
-      "logo": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
-      "video_id": "VwkvwzKpnJ",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/VwkvwzKpnJ",
-      "attempts": [],
-      "url": "",
-      "status": "inconclusivo",
-      "erro": "Bloqueio geográfico informado pela fonte; não contornar"
-    },
     {
       "id": "N516NlNkgM",
       "name": "Rede Mais Família",
@@ -38,7 +25,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.07,
+          "tempo_real_s": 4.21,
           "codecs": [
             {
               "codec_type": "audio",
@@ -121,7 +108,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.18,
+          "tempo_real_s": 3.23,
           "codecs": [
             {
               "codec_type": "audio",
@@ -192,7 +179,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.52,
+          "tempo_real_s": 3.07,
           "codecs": [
             {
               "codec_type": "audio",
@@ -260,10 +247,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.14,
+          "tempo_real_s": 2.67,
           "codecs": [
             {
               "codec_type": "audio",
@@ -334,7 +321,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.35,
+          "tempo_real_s": 3.13,
           "codecs": [
             {
               "codec_type": "audio",
@@ -405,7 +392,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.89,
+          "tempo_real_s": 2.87,
           "codecs": [
             {
               "codec_type": "audio",
@@ -476,7 +463,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.1,
+          "tempo_real_s": 2.88,
           "codecs": [
             {
               "codec_type": "audio",
@@ -544,10 +531,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.1,
+          "tempo_real_s": 2.66,
           "codecs": [
             {
               "codec_type": "audio",
@@ -618,7 +605,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.02,
+          "tempo_real_s": 2.52,
           "codecs": [
             {
               "codec_type": "audio",
@@ -689,7 +676,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.18,
+          "tempo_real_s": 3.11,
           "codecs": [
             {
               "codec_type": "audio",
@@ -757,10 +744,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
           "status": "tocando",
-          "frames": 478,
+          "frames": 477,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.12,
+          "tempo_real_s": 2.45,
           "codecs": [
             {
               "codec_type": "audio",
@@ -831,7 +818,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.99,
+          "tempo_real_s": 2.34,
           "codecs": [
             {
               "codec_type": "audio",
@@ -899,10 +886,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
           "status": "tocando",
-          "frames": 406,
+          "frames": 405,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.09,
+          "tempo_real_s": 2.09,
           "codecs": [
             {
               "codec_type": "audio",
@@ -969,7 +956,7 @@
       "attempts": [],
       "url": "https://77cdn-global.phiztv.com/live/7f47d5de-18e2-470b-ad54-67252f61b020/index.m3u8",
       "status": "inativo",
-      "failures": 1,
+      "failures": 2,
       "last_ok": "2026-12-21T05:30:21.637115+00:00",
       "erro": "Sem transmissão ativa na coleta completa"
     }
