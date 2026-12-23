@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-22T23:01:38.797065+00:00",
+  "coletado_em": "2026-12-23T05:55:10.795240+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -640,7 +640,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 21,
+        "subscribers": 22,
         "videos": 1
       },
       "isPremium": false,
@@ -772,7 +772,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 34,
+        "subscribers": 35,
         "videos": 1
       },
       "isPremium": false,
@@ -871,7 +871,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 1986,
+        "subscribers": 1987,
         "videos": 131
       },
       "isPremium": false,
@@ -1555,6 +1555,70 @@
   ],
   "videos": [
     {
+      "id": "4l6JyX0prq",
+      "handle": "alucinados-por-velocidade-12h-taruma-amg-cup-copa-joy-fdelta-hb20cup-osr-classicchallenge",
+      "name": "ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "\\n\\n🏎️ ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge\\n\\n",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "\n\n🏎️ ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge\n\n"
+          }
+        ]
+      },
+      "duration": "01:59:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/0a9a10bc-74e8-42d3-977f-7ec1b4e64e80.jpg",
+      "link": "/watch/4l6JyX0prq",
+      "views": 0,
+      "channel": {
+        "id": "MbN6LYJjGg",
+        "name": "High Speed TV",
+        "handle": "highspeedtv",
+        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-22T22:59:26.796395",
+      "scheduledAt": "2026-12-22T23:06:51.184516",
+      "liveStartDate": "2026-12-22T23:06:51.184518",
+      "type": 1,
+      "isShort": false,
+      "status": 13,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": "vjsoohet"
+    },
+    {
       "id": "aZjMOw4pVL",
       "handle": "lance-na-tv-43",
       "name": "Lance Na TV",
@@ -1600,7 +1664,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 0,
+        "views": 1,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -1664,7 +1728,7 @@
         "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 3,
+        "views": 4,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -1981,10 +2045,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 3,
+        "views": 5,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -2045,10 +2109,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 0,
+        "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 3,
+        "views": 5,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8016,7 +8080,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 42,
+        "views": 43,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8353,10 +8417,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 191,
+        "likes": 192,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10682,
+        "views": 10686,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -10113,7 +10177,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2776,
+        "views": 2777,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -12132,7 +12196,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4116,
+        "views": 4120,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -14920,7 +14984,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13403,
+        "views": 13404,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -17762,7 +17826,7 @@
         "likes": 181,
         "dislikes": 0,
         "subscribers": 11,
-        "views": 8935,
+        "views": 8936,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 609
@@ -33091,9 +33155,9 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 117,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
-        "messages": 60
+        "messages": 62
       },
       "user": null,
       "isPremium": false,
@@ -66821,10 +66885,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 143,
+        "likes": 144,
         "dislikes": 0,
         "subscribers": 24,
-        "views": 3608,
+        "views": 3609,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 278
@@ -67108,7 +67172,7 @@
         "likes": 114,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2670,
+        "views": 2671,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 453
@@ -75343,9 +75407,9 @@
         "dislikes": 1,
         "subscribers": 0,
         "views": 798,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
-        "messages": 75
+        "messages": 77
       },
       "user": null,
       "isPremium": false,
@@ -75407,7 +75471,7 @@
         "dislikes": 1,
         "subscribers": 0,
         "views": 399,
-        "realtimeViewers": 2,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 24
       },
@@ -75471,9 +75535,9 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 275,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
-        "messages": 49
+        "messages": 50
       },
       "user": null,
       "isPremium": false,
@@ -75535,7 +75599,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 58,
-        "realtimeViewers": 2,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 9
       },
@@ -75598,8 +75662,8 @@
         "likes": 10,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 518,
-        "realtimeViewers": 1,
+        "views": 519,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 16
       },
@@ -75663,7 +75727,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 98,
-        "realtimeViewers": 5,
+        "realtimeViewers": 15,
         "comments": 0,
         "messages": 14
       },
@@ -75726,8 +75790,8 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1209,
-        "realtimeViewers": 1,
+        "views": 1210,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
       },
@@ -75791,7 +75855,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 577,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
       },
@@ -75854,8 +75918,8 @@
         "likes": 16,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 785,
-        "realtimeViewers": 1,
+        "views": 786,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 163
       },
@@ -97876,7 +97940,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 1069,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 60
       },
@@ -97939,8 +98003,8 @@
         "likes": 33,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2376,
-        "realtimeViewers": 1,
+        "views": 2377,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 114
       },
@@ -98003,7 +98067,7 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 908,
+        "views": 909,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 63
@@ -101960,7 +102024,7 @@
         "likes": 611,
         "dislikes": 1,
         "subscribers": 47,
-        "views": 27710,
+        "views": 27711,
         "realtimeViewers": 0,
         "comments": 12,
         "messages": 3163
@@ -107036,7 +107100,7 @@
         "likes": 265,
         "dislikes": 1,
         "subscribers": 108,
-        "views": 6957,
+        "views": 6961,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1433
@@ -114389,70 +114453,6 @@
       "videoExternalId": null
     },
     {
-      "id": "4l6JyX0prq",
-      "handle": "alucinados-por-velocidade-12h-taruma-amg-cup-copa-joy-fdelta-hb20cup-osr-classicchallenge",
-      "name": "ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "\\n\\n🏎️ ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge\\n\\n",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "\n\n🏎️ ALUCINADOS POR VELOCIDADE | 12H Tarumã, AMG Cup, Copa Joy, FDelta, HB20Cup, OSR, ClassicChallenge\n\n"
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/0a9a10bc-74e8-42d3-977f-7ec1b4e64e80.jpg",
-      "link": "/watch/4l6JyX0prq",
-      "views": 0,
-      "channel": {
-        "id": "MbN6LYJjGg",
-        "name": "High Speed TV",
-        "handle": "highspeedtv",
-        "image": "https://assets.phiztv.com/api-assets/2da3df82-17ed-4240-b443-45885e8602ff.jpg",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-22T22:59:26.796395",
-      "scheduledAt": "2026-12-22T23:00:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "eM611AD6mB",
       "handle": "hora-da-aguia-105-tudo-sobre-o-sao-jose-ec-09-11-2026",
       "name": "HORA DA ÁGUIA #105 | TUDO SOBRE O SÃO JOSÉ EC | 09-11-2026",
@@ -115648,9 +115648,9 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 88,
-      "unicos": 1291,
+      "unicos": 1292,
       "totais_informados": [
-        1291
+        1292
       ]
     },
     {
@@ -116163,9 +116163,9 @@
         "channelId": "MbN6LYJjGg"
       },
       "paginas_incluindo_final_vazia": 42,
-      "unicos": 604,
+      "unicos": 605,
       "totais_informados": [
-        604
+        605
       ]
     },
     {
