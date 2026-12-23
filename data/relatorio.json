@@ -1,13 +1,14 @@
 {
-  "data": "2026-12-23T13:40:28.509987+00:00",
+  "data": "2026-12-23T22:54:12.068446+00:00",
   "coleta_completa": true,
   "protecao_apagao": false,
   "totais": {
-    "tocando": 13,
+    "tocando": 12,
+    "inconclusivo": 1,
     "inativo": 1
   },
   "canais_catalogados": 47,
-  "conteudos_catalogados": 1304,
+  "conteudos_catalogados": 1303,
   "transmissoes_ativas_catalogadas": 13,
   "removidos": [],
   "testes": [
@@ -25,7 +26,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.1,
+          "tempo_real_s": 4.04,
           "codecs": [
             {
               "codec_type": "audio",
@@ -104,11 +105,43 @@
       "attempts": [
         {
           "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
+          "status": "inativo",
+          "frames": 0,
+          "returncode": 8,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.25,
+          "codecs": [],
+          "erro": "[in#0 @ 0x55f6cf797200] Error opening input: Server returned 404 Not Found\nError opening input file https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8.\nError opening input files: Server returned 404 Not Found\n"
+        },
+        {
+          "url": "https://77cdn.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
+          "status": "inconclusivo",
+          "frames": 0,
+          "returncode": 8,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.17,
+          "codecs": [],
+          "erro": "[in#0 @ 0x55a83afae200] Error opening input: Server returned 403 Forbidden (access denied)\nError opening input file https://77cdn.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8.\nError opening input files: Server returned 403 Forbidden (access denied)\n"
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
+      "status": "inconclusivo"
+    },
+    {
+      "id": "2n1kyPAj90",
+      "name": "Travel Plus",
+      "logo": "https://assets.phiztv.com/api-assets/d9b1cfba-ea0c-40e4-8966-26964dc96698.png",
+      "video_id": "yXjYP1D6JD",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/yXjYP1D6JD",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
           "status": "tocando",
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.8,
+          "tempo_real_s": 2.65,
           "codecs": [
             {
               "codec_type": "audio",
@@ -162,77 +195,6 @@
           "erro": ""
         }
       ],
-      "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
-      "status": "tocando"
-    },
-    {
-      "id": "2n1kyPAj90",
-      "name": "Travel Plus",
-      "logo": "https://assets.phiztv.com/api-assets/d9b1cfba-ea0c-40e4-8966-26964dc96698.png",
-      "video_id": "yXjYP1D6JD",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/yXjYP1D6JD",
-      "attempts": [
-        {
-          "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
-          "status": "tocando",
-          "frames": 240,
-          "returncode": 0,
-          "duracao_teste_s": 8,
-          "tempo_real_s": 0.9,
-          "codecs": [
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 640,
-              "height": 360
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 854,
-              "height": 480
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1280,
-              "height": 720
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1920,
-              "height": 1080
-            }
-          ],
-          "erro": "40] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 179 >= 179\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 182 >= 182\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 184 >= 184\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 188 >= 188\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 191 >= 191\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 194 >= 194\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 196 >= 196\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 200 >= 200\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 203 >= 203\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 206 >= 206\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 208 >= 208\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 212 >= 212\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 215 >= 215\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 218 >= 218\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 220 >= 220\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 224 >= 224\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 227 >= 227\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 230 >= 230\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 232 >= 232\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 236 >= 236\n[null @ 0x562fd8fd2640] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 239 >= 239\n"
-        }
-      ],
       "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
       "status": "tocando"
     },
@@ -247,10 +209,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.78,
+          "tempo_real_s": 3.27,
           "codecs": [
             {
               "codec_type": "audio",
@@ -318,10 +280,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 170,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.8,
+          "tempo_real_s": 2.97,
           "codecs": [
             {
               "codec_type": "audio",
@@ -392,7 +354,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.79,
+          "tempo_real_s": 2.56,
           "codecs": [
             {
               "codec_type": "audio",
@@ -460,10 +422,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 159,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.77,
+          "tempo_real_s": 2.71,
           "codecs": [
             {
               "codec_type": "audio",
@@ -531,10 +493,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.79,
+          "tempo_real_s": 2.54,
           "codecs": [
             {
               "codec_type": "audio",
@@ -605,7 +567,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.77,
+          "tempo_real_s": 2.9,
           "codecs": [
             {
               "codec_type": "audio",
@@ -673,10 +635,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.83,
+          "tempo_real_s": 2.6,
           "codecs": [
             {
               "codec_type": "audio",
@@ -744,10 +706,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
           "status": "tocando",
-          "frames": 476,
+          "frames": 474,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.81,
+          "tempo_real_s": 2.93,
           "codecs": [
             {
               "codec_type": "audio",
@@ -818,7 +780,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.69,
+          "tempo_real_s": 3.11,
           "codecs": [
             {
               "codec_type": "audio",
@@ -889,7 +851,7 @@
           "frames": 398,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.81,
+          "tempo_real_s": 2.49,
           "codecs": [
             {
               "codec_type": "audio",
@@ -956,7 +918,7 @@
       "attempts": [],
       "url": "https://77cdn-global.phiztv.com/live/ed3d64c5-eb47-4823-ae8e-36029d837582/index.m3u8",
       "status": "inativo",
-      "failures": 0,
+      "failures": 1,
       "last_ok": "2026-12-23T05:55:35.475018+00:00",
       "erro": "Sem transmissão ativa na coleta completa"
     }
