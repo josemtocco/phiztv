@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-26T21:45:46.561851+00:00",
+  "coletado_em": "2026-12-27T05:38:18.288469+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -79,7 +79,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 21,
+        "subscribers": 22,
         "videos": 1
       },
       "isPremium": false,
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 66,
+        "subscribers": 67,
         "videos": 1
       },
       "isPremium": false,
@@ -8356,7 +8356,7 @@
         "likes": 192,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10750,
+        "views": 10753,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -8667,7 +8667,7 @@
         "likes": 10,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 473,
+        "views": 474,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 46
@@ -10113,7 +10113,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2803,
+        "views": 2807,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -11361,7 +11361,7 @@
         "likes": 177,
         "dislikes": 1,
         "subscribers": 13,
-        "views": 10341,
+        "views": 10342,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1074
@@ -12132,7 +12132,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4165,
+        "views": 4169,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -14920,7 +14920,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13417,
+        "views": 13418,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -25324,7 +25324,7 @@
         "likes": 90,
         "dislikes": 0,
         "subscribers": 7,
-        "views": 2942,
+        "views": 2943,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 175
@@ -33093,7 +33093,7 @@
         "views": 121,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 66
+        "messages": 67
       },
       "user": null,
       "isPremium": false,
@@ -51779,10 +51779,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 133,
+        "likes": 134,
         "dislikes": 0,
         "subscribers": 7,
-        "views": 3954,
+        "views": 3956,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 423
@@ -52383,7 +52383,7 @@
         "likes": 116,
         "dislikes": 1,
         "subscribers": 3,
-        "views": 3012,
+        "views": 3013,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 198
@@ -55035,7 +55035,7 @@
         "likes": 211,
         "dislikes": 1,
         "subscribers": 21,
-        "views": 8042,
+        "views": 8043,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 715
@@ -75339,13 +75339,13 @@
       "isShort": false,
       "status": 12,
       "metrics": {
-        "likes": 32,
+        "likes": 34,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 813,
+        "views": 816,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 80
+        "messages": 81
       },
       "user": null,
       "isPremium": false,
@@ -75406,7 +75406,7 @@
         "likes": 13,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 404,
+        "views": 405,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
@@ -75470,7 +75470,7 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 282,
+        "views": 283,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 54
@@ -75534,7 +75534,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 62,
+        "views": 63,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 9
@@ -75662,7 +75662,7 @@
         "likes": 8,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 101,
+        "views": 102,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 15
@@ -75726,7 +75726,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1218,
+        "views": 1219,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 26
@@ -75790,7 +75790,7 @@
         "likes": 14,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 579,
+        "views": 580,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 32
@@ -75854,7 +75854,7 @@
         "likes": 19,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 791,
+        "views": 792,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 164
@@ -79525,7 +79525,7 @@
         "likes": 245,
         "dislikes": 0,
         "subscribers": 27,
-        "views": 5800,
+        "views": 5801,
         "realtimeViewers": 0,
         "comments": 3,
         "messages": 353
@@ -97875,8 +97875,8 @@
         "likes": 34,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2381,
-        "realtimeViewers": 4,
+        "views": 2382,
+        "realtimeViewers": 7,
         "comments": 0,
         "messages": 115
       },
@@ -101832,7 +101832,7 @@
         "likes": 611,
         "dislikes": 1,
         "subscribers": 47,
-        "views": 27712,
+        "views": 27714,
         "realtimeViewers": 0,
         "comments": 12,
         "messages": 3163
@@ -105438,7 +105438,7 @@
         "likes": 496,
         "dislikes": 4,
         "subscribers": 192,
-        "views": 21970,
+        "views": 21971,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 2223

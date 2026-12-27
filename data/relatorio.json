@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-26T21:46:01.122061+00:00",
+  "data": "2026-12-27T05:38:27.386447+00:00",
   "coleta_completa": true,
   "protecao_apagao": false,
   "totais": {
@@ -25,7 +25,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.1,
+          "tempo_real_s": 1.14,
           "codecs": [
             {
               "codec_type": "audio",
@@ -108,7 +108,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.44,
+          "tempo_real_s": 1.29,
           "codecs": [
             {
               "codec_type": "audio",
@@ -179,7 +179,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.58,
+          "tempo_real_s": 0.88,
           "codecs": [
             {
               "codec_type": "audio",
@@ -247,10 +247,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.1,
+          "tempo_real_s": 0.9,
           "codecs": [
             {
               "codec_type": "audio",
@@ -321,7 +321,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.55,
+          "tempo_real_s": 0.75,
           "codecs": [
             {
               "codec_type": "audio",
@@ -389,10 +389,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.54,
+          "tempo_real_s": 0.88,
           "codecs": [
             {
               "codec_type": "audio",
@@ -463,7 +463,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.12,
+          "tempo_real_s": 0.8,
           "codecs": [
             {
               "codec_type": "audio",
@@ -534,7 +534,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.6,
+          "tempo_real_s": 1.32,
           "codecs": [
             {
               "codec_type": "audio",
@@ -605,7 +605,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.86,
+          "tempo_real_s": 0.69,
           "codecs": [
             {
               "codec_type": "audio",
@@ -676,7 +676,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.52,
+          "tempo_real_s": 1.13,
           "codecs": [
             {
               "codec_type": "audio",
@@ -744,10 +744,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
           "status": "tocando",
-          "frames": 240,
+          "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.41,
+          "tempo_real_s": 0.77,
           "codecs": [
             {
               "codec_type": "audio",
@@ -814,7 +814,7 @@
       "attempts": [],
       "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
       "status": "inativo",
-      "failures": 0,
+      "failures": 1,
       "last_ok": "2026-12-26T12:56:26.443928+00:00",
       "erro": "Sem transmissão ativa na coleta completa"
     },
@@ -828,7 +828,7 @@
       "attempts": [],
       "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
       "status": "inativo",
-      "failures": 0,
+      "failures": 1,
       "last_ok": "2026-12-26T12:56:26.443935+00:00",
       "erro": "Sem transmissão ativa na coleta completa"
     },
@@ -842,7 +842,7 @@
       "attempts": [],
       "url": "https://77cdn-global.phiztv.com/live/6e79af8f-fdaa-4f79-a286-73f052a7eab9/index.m3u8",
       "status": "inativo",
-      "failures": 0,
+      "failures": 1,
       "last_ok": "2026-12-26T12:56:26.443873+00:00",
       "erro": "Sem transmissão ativa na coleta completa"
     }
