@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-29T14:57:52.569321+00:00",
+  "coletado_em": "2026-12-29T23:32:33.264295+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -14,7 +14,7 @@
       "status": 2,
       "metrics": {
         "subscribers": 18,
-        "videos": 119
+        "videos": 118
       },
       "isPremium": false,
       "payToViewConfig": {
@@ -2048,7 +2048,7 @@
         "likes": 1,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 12,
+        "views": 13,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8420,7 +8420,7 @@
         "likes": 192,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10790,
+        "views": 10792,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -10177,7 +10177,7 @@
         "likes": 99,
         "dislikes": 0,
         "subscribers": 6,
-        "views": 2830,
+        "views": 2832,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 156
@@ -12196,7 +12196,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4192,
+        "views": 4193,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -14984,7 +14984,7 @@
         "likes": 204,
         "dislikes": 0,
         "subscribers": 12,
-        "views": 13425,
+        "views": 13427,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1481
@@ -18079,7 +18079,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 216,
+        "views": 217,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 17
@@ -23496,7 +23496,7 @@
         "likes": 19,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 467,
+        "views": 468,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 59
@@ -29129,7 +29129,7 @@
         "likes": 12,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 716,
+        "views": 717,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 3
@@ -32942,7 +32942,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 194,
+        "views": 195,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 9
@@ -33154,10 +33154,10 @@
         "likes": 10,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 124,
-        "realtimeViewers": 1,
+        "views": 125,
+        "realtimeViewers": 2,
         "comments": 0,
-        "messages": 67
+        "messages": 68
       },
       "user": null,
       "isPremium": false,
@@ -34492,7 +34492,7 @@
         "likes": 256,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 14544,
+        "views": 14545,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 1927
@@ -36144,7 +36144,7 @@
         "likes": 257,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 13094,
+        "views": 13095,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 1914
@@ -55099,7 +55099,7 @@
         "likes": 211,
         "dislikes": 1,
         "subscribers": 21,
-        "views": 8044,
+        "views": 8045,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 715
@@ -75406,7 +75406,7 @@
         "likes": 35,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 826,
+        "views": 828,
         "realtimeViewers": 1,
         "comments": 0,
         "messages": 83
@@ -75470,8 +75470,8 @@
         "likes": 13,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 410,
-        "realtimeViewers": 5,
+        "views": 411,
+        "realtimeViewers": 2,
         "comments": 0,
         "messages": 25
       },
@@ -75534,7 +75534,7 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 286,
+        "views": 287,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 56
@@ -75598,8 +75598,8 @@
         "likes": 6,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 68,
-        "realtimeViewers": 1,
+        "views": 69,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 9
       },
@@ -75662,8 +75662,8 @@
         "likes": 10,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 528,
-        "realtimeViewers": 0,
+        "views": 530,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 16
       },
@@ -75726,8 +75726,8 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 106,
-        "realtimeViewers": 0,
+        "views": 107,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 15
       },
@@ -75790,8 +75790,8 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1223,
-        "realtimeViewers": 0,
+        "views": 1224,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 27
       },
@@ -75855,7 +75855,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 584,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 34
       },
@@ -75918,8 +75918,8 @@
         "likes": 20,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 795,
-        "realtimeViewers": 0,
+        "views": 796,
+        "realtimeViewers": 2,
         "comments": 0,
         "messages": 164
       },
@@ -78812,7 +78812,7 @@
         "likes": 380,
         "dislikes": 2,
         "subscribers": 29,
-        "views": 17124,
+        "views": 17125,
         "realtimeViewers": 0,
         "comments": 4,
         "messages": 1509
@@ -92909,7 +92909,7 @@
         "likes": 150,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 2507,
+        "views": 2508,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 356
@@ -97939,8 +97939,8 @@
         "likes": 34,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2387,
-        "realtimeViewers": 0,
+        "views": 2389,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 115
       },
@@ -105502,7 +105502,7 @@
         "likes": 496,
         "dislikes": 4,
         "subscribers": 192,
-        "views": 21973,
+        "views": 21974,
         "realtimeViewers": 0,
         "comments": 5,
         "messages": 2223
@@ -114005,70 +114005,6 @@
       "videoExternalId": null
     },
     {
-      "id": "dYkrdz76ZD",
-      "handle": "lance-na-tv-48",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/e94623e2-0c5e-4c10-8985-c5729854c67a.jpg",
-      "link": "/watch/dYkrdz76ZD",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T13:30:15.096961",
-      "scheduledAt": "2026-12-29T22:45:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "eM611AD6mB",
       "handle": "hora-da-aguia-105-tudo-sobre-o-sao-jose-ec-09-11-2026",
       "name": "HORA DA ÁGUIA #105 | TUDO SOBRE O SÃO JOSÉ EC | 09-11-2026",
@@ -115273,9 +115209,9 @@
       "endpoint": "videos/live",
       "filtro": {},
       "paginas_incluindo_final_vazia": 83,
-      "unicos": 1217,
+      "unicos": 1216,
       "totais_informados": [
-        1217
+        1216
       ]
     },
     {
