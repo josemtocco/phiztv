@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-30T23:37:08.732115+00:00",
+  "data": "2026-12-31T06:11:18.573006+00:00",
   "coleta_completa": true,
   "protecao_apagao": false,
   "totais": {
@@ -24,7 +24,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 2.71,
+          "tempo_real_s": 5.28,
           "codecs": [
             {
               "codec_type": "audio",
@@ -107,7 +107,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.51,
+          "tempo_real_s": 1.77,
           "codecs": [
             {
               "codec_type": "audio",
@@ -175,10 +175,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 241,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.5,
+          "tempo_real_s": 2.33,
           "codecs": [
             {
               "codec_type": "audio",
@@ -229,7 +229,7 @@
               "height": 1080
             }
           ],
-          "erro": ""
+          "erro": "[null @ 0x5566b6257440] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 106 >= 106\n"
         }
       ],
       "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
@@ -249,7 +249,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.6,
+          "tempo_real_s": 1.67,
           "codecs": [
             {
               "codec_type": "audio",
@@ -320,7 +320,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.98,
+          "tempo_real_s": 2.35,
           "codecs": [
             {
               "codec_type": "audio",
@@ -388,10 +388,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.61,
+          "tempo_real_s": 1.66,
           "codecs": [
             {
               "codec_type": "audio",
@@ -462,7 +462,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.5,
+          "tempo_real_s": 2.46,
           "codecs": [
             {
               "codec_type": "audio",
@@ -533,7 +533,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.6,
+          "tempo_real_s": 1.58,
           "codecs": [
             {
               "codec_type": "audio",
@@ -604,7 +604,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.96,
+          "tempo_real_s": 2.22,
           "codecs": [
             {
               "codec_type": "audio",
@@ -675,7 +675,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.3,
+          "tempo_real_s": 1.61,
           "codecs": [
             {
               "codec_type": "audio",
@@ -743,10 +743,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
           "status": "tocando",
-          "frames": 476,
+          "frames": 479,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.35,
+          "tempo_real_s": 2.35,
           "codecs": [
             {
               "codec_type": "audio",
@@ -817,7 +817,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.44,
+          "tempo_real_s": 2.16,
           "codecs": [
             {
               "codec_type": "audio",
@@ -888,7 +888,7 @@
           "frames": 478,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.33,
+          "tempo_real_s": 1.98,
           "codecs": [
             {
               "codec_type": "audio",
