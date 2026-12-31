@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-31T14:26:17.859810+00:00",
+  "coletado_em": "2026-12-31T23:32:30.378561+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 72,
+        "subscribers": 73,
         "videos": 1
       },
       "isPremium": false,
@@ -1554,6 +1554,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "X7kQEaOkxr",
+      "handle": "lance-na-tv-50",
+      "name": "Lance Na TV",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/53be9f09-b495-4be6-a111-e45674b9aae4.jpg",
+      "link": "/watch/X7kQEaOkxr",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-14T13:32:14.373205",
+      "scheduledAt": "2026-12-31T22:45:07.839227",
+      "liveStartDate": "2026-12-31T22:45:07.839227",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 0,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
     {
       "id": "9bkAEVPkgM",
       "handle": "especial-turismo-1-4-mg-2026-com-elder-melhorim-e-frank-guerra-entusiastas-sobre-rodas",
@@ -8080,7 +8144,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 47,
+        "views": 48,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8272,7 +8336,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 47,
+        "views": 48,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8420,7 +8484,7 @@
         "likes": 192,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10808,
+        "views": 10813,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -12196,7 +12260,7 @@
         "likes": 111,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4216,
+        "views": 4225,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -18079,7 +18143,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 217,
+        "views": 218,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 17
@@ -32628,10 +32692,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 115,
+        "likes": 116,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 3754,
+        "views": 3756,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 193
@@ -33315,10 +33379,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 93,
+        "likes": 94,
         "dislikes": 1,
         "subscribers": 9,
-        "views": 2113,
+        "views": 2114,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 117
@@ -34849,10 +34913,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 127,
+        "likes": 128,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 4055,
+        "views": 4056,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 355
@@ -36488,7 +36552,7 @@
         "likes": 117,
         "dislikes": 0,
         "subscribers": 13,
-        "views": 3422,
+        "views": 3423,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 306
@@ -37676,7 +37740,7 @@
         "likes": 15,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 408,
+        "views": 409,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 40
@@ -61212,7 +61276,7 @@
         "likes": 306,
         "dislikes": 0,
         "subscribers": 25,
-        "views": 11489,
+        "views": 11490,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1213
@@ -66644,7 +66708,7 @@
         "likes": 448,
         "dislikes": 0,
         "subscribers": 30,
-        "views": 26322,
+        "views": 26323,
         "realtimeViewers": 0,
         "comments": 6,
         "messages": 1309
@@ -71723,7 +71787,7 @@
         "likes": 134,
         "dislikes": 0,
         "subscribers": 11,
-        "views": 2618,
+        "views": 2619,
         "realtimeViewers": 0,
         "comments": 2,
         "messages": 193
@@ -75406,8 +75470,8 @@
         "likes": 36,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 835,
-        "realtimeViewers": 1,
+        "views": 839,
+        "realtimeViewers": 2,
         "comments": 0,
         "messages": 85
       },
@@ -75471,7 +75535,7 @@
         "dislikes": 1,
         "subscribers": 0,
         "views": 417,
-        "realtimeViewers": 2,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
       },
@@ -75534,10 +75598,10 @@
         "likes": 10,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 293,
-        "realtimeViewers": 6,
+        "views": 294,
+        "realtimeViewers": 0,
         "comments": 0,
-        "messages": 59
+        "messages": 60
       },
       "user": null,
       "isPremium": false,
@@ -75599,7 +75663,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 72,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 9
       },
@@ -75726,8 +75790,8 @@
         "likes": 10,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 110,
-        "realtimeViewers": 1,
+        "views": 111,
+        "realtimeViewers": 5,
         "comments": 0,
         "messages": 15
       },
@@ -75790,7 +75854,7 @@
         "likes": 5,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1229,
+        "views": 1230,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 28
@@ -75857,7 +75921,7 @@
         "views": 586,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 34
+        "messages": 35
       },
       "user": null,
       "isPremium": false,
@@ -75919,7 +75983,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 799,
-        "realtimeViewers": 1,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 164
       },
@@ -97940,7 +98004,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 1075,
-        "realtimeViewers": 2,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 60
       },
@@ -98004,7 +98068,7 @@
         "dislikes": 5,
         "subscribers": 0,
         "views": 2392,
-        "realtimeViewers": 2,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 115
       },
@@ -114005,70 +114069,6 @@
       "videoExternalId": null
     },
     {
-      "id": "X7kQEaOkxr",
-      "handle": "lance-na-tv-50",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. ",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "Acompanhe os principais leilões agropecuários do mês! Confira uma programação completa de eventos, com oportunidades para quem busca genética de qualidade, reprodutores, matrizes e animais selecionados. Fique por dentro dos leilões e acompanhe as transmissões do Canal do Criador, Canal Rural e Lance Rural. "
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/53be9f09-b495-4be6-a111-e45674b9aae4.jpg",
-      "link": "/watch/X7kQEaOkxr",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-14T13:32:14.373205",
-      "scheduledAt": "2026-12-31T22:45:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
       "id": "eM611AD6mB",
       "handle": "hora-da-aguia-105-tudo-sobre-o-sao-jose-ec-09-11-2026",
       "name": "HORA DA ÁGUIA #105 | TUDO SOBRE O SÃO JOSÉ EC | 09-11-2026",
@@ -115264,9 +115264,9 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 88,
-      "unicos": 1292,
+      "unicos": 1293,
       "totais_informados": [
-        1292
+        1293
       ]
     },
     {
@@ -115284,9 +115284,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 114,
+      "unicos": 115,
       "totais_informados": [
-        114
+        115
       ]
     },
     {
