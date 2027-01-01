@@ -15,7 +15,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.07,
+          "tempo_real_s": 1.8,
           "codecs": [
             {
               "codec_type": "audio",
@@ -84,7 +84,7 @@
       "url": "https://77cdn-global.phiztv.com/live/fb1145ca-4a97-45b1-b752-f8f728b7cced/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750641+00:00"
+      "last_ok": "2027-01-01T19:48:15.335581+00:00"
     },
     "G156VvG6Yq": {
       "id": "G156VvG6Yq",
@@ -100,7 +100,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.82,
+          "tempo_real_s": 1.23,
           "codecs": [
             {
               "codec_type": "audio",
@@ -157,7 +157,7 @@
       "url": "https://77cdn-global.phiztv.com/live/13684449-b2a9-4f46-9024-7445d615f346/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750647+00:00"
+      "last_ok": "2027-01-01T19:48:15.335586+00:00"
     },
     "2n1kyPAj90": {
       "id": "2n1kyPAj90",
@@ -173,7 +173,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.87,
+          "tempo_real_s": 0.84,
           "codecs": [
             {
               "codec_type": "audio",
@@ -230,7 +230,7 @@
       "url": "https://77cdn-global.phiztv.com/live/8ae865f3-b56c-4dcd-929d-54555e166fcd/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750651+00:00"
+      "last_ok": "2027-01-01T19:48:15.335590+00:00"
     },
     "EQz6oy3kqx": {
       "id": "EQz6oy3kqx",
@@ -242,152 +242,6 @@
       "attempts": [
         {
           "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
-          "status": "tocando",
-          "frames": 239,
-          "returncode": 0,
-          "duracao_teste_s": 8,
-          "tempo_real_s": 0.88,
-          "codecs": [
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 640,
-              "height": 360
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 854,
-              "height": 480
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1280,
-              "height": 720
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1920,
-              "height": 1080
-            }
-          ],
-          "erro": ""
-        }
-      ],
-      "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
-      "status": "tocando",
-      "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750654+00:00"
-    },
-    "xQAkdL2kd8": {
-      "id": "xQAkdL2kd8",
-      "name": "So Policial",
-      "logo": "https://assets.phiztv.com/api-assets/4855b02d-f559-4aa4-b875-75e76983d155.png",
-      "video_id": "QAkd3KAjd8",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/QAkd3KAjd8",
-      "attempts": [
-        {
-          "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
-          "status": "tocando",
-          "frames": 239,
-          "returncode": 0,
-          "duracao_teste_s": 8,
-          "tempo_real_s": 0.91,
-          "codecs": [
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 640,
-              "height": 360
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 854,
-              "height": 480
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1280,
-              "height": 720
-            },
-            {
-              "codec_type": "audio",
-              "codec_name": "aac",
-              "width": null,
-              "height": null
-            },
-            {
-              "codec_type": "video",
-              "codec_name": "h264",
-              "width": 1920,
-              "height": 1080
-            }
-          ],
-          "erro": ""
-        }
-      ],
-      "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
-      "status": "tocando",
-      "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750658+00:00"
-    },
-    "YPap8xGpmW": {
-      "id": "YPap8xGpmW",
-      "name": "National Sports Channel",
-      "logo": "https://assets.phiztv.com/api-assets/96ce05e4-fdea-4df7-af57-f4b72352a370.png",
-      "video_id": "Mg6wM3aky1",
-      "category": "Ao vivo",
-      "page": "https://phiztv.com/watch/Mg6wM3aky1",
-      "attempts": [
-        {
-          "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
           "status": "tocando",
           "frames": 239,
           "returncode": 0,
@@ -446,10 +300,156 @@
           "erro": ""
         }
       ],
+      "url": "https://77cdn-global.phiztv.com/live/2cbfc7c9-3b1f-417a-82ae-ee44751ad8ce/index.m3u8",
+      "status": "tocando",
+      "failures": 0,
+      "last_ok": "2027-01-01T19:48:15.335593+00:00"
+    },
+    "xQAkdL2kd8": {
+      "id": "xQAkdL2kd8",
+      "name": "So Policial",
+      "logo": "https://assets.phiztv.com/api-assets/4855b02d-f559-4aa4-b875-75e76983d155.png",
+      "video_id": "QAkd3KAjd8",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/QAkd3KAjd8",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
+          "status": "tocando",
+          "frames": 174,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.69,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
+      "url": "https://77cdn-global.phiztv.com/live/6f966922-03f6-4da5-8df3-d23f03b4f534/index.m3u8",
+      "status": "tocando",
+      "failures": 0,
+      "last_ok": "2027-01-01T19:48:15.335596+00:00"
+    },
+    "YPap8xGpmW": {
+      "id": "YPap8xGpmW",
+      "name": "National Sports Channel",
+      "logo": "https://assets.phiztv.com/api-assets/96ce05e4-fdea-4df7-af57-f4b72352a370.png",
+      "video_id": "Mg6wM3aky1",
+      "category": "Ao vivo",
+      "page": "https://phiztv.com/watch/Mg6wM3aky1",
+      "attempts": [
+        {
+          "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
+          "status": "tocando",
+          "frames": 239,
+          "returncode": 0,
+          "duracao_teste_s": 8,
+          "tempo_real_s": 0.75,
+          "codecs": [
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 854,
+              "height": 480
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1280,
+              "height": 720
+            },
+            {
+              "codec_type": "audio",
+              "codec_name": "aac",
+              "width": null,
+              "height": null
+            },
+            {
+              "codec_type": "video",
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "erro": ""
+        }
+      ],
       "url": "https://77cdn-global.phiztv.com/live/7bd5d3ed-f6ee-4eff-a1d4-ab2c8ae04958/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750661+00:00"
+      "last_ok": "2027-01-01T19:48:15.335599+00:00"
     },
     "xdYkrNKkZD": {
       "id": "xdYkrNKkZD",
@@ -465,7 +465,7 @@
           "frames": 239,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.87,
+          "tempo_real_s": 0.76,
           "codecs": [
             {
               "codec_type": "audio",
@@ -522,7 +522,7 @@
       "url": "https://77cdn-global.phiztv.com/live/7885eb87-6fe8-4d3f-a9c3-f5da86003e1f/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750664+00:00"
+      "last_ok": "2027-01-01T19:48:15.335602+00:00"
     },
     "xaZjMvOkVL": {
       "id": "xaZjMvOkVL",
@@ -535,10 +535,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.87,
+          "tempo_real_s": 0.84,
           "codecs": [
             {
               "codec_type": "audio",
@@ -595,7 +595,7 @@
       "url": "https://77cdn-global.phiztv.com/live/187702a5-c40d-4c3a-986f-1b3abfbaef69/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750667+00:00"
+      "last_ok": "2027-01-01T19:48:15.335604+00:00"
     },
     "9aNk7xXp2Q": {
       "id": "9aNk7xXp2Q",
@@ -611,7 +611,7 @@
           "frames": 199,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.81,
+          "tempo_real_s": 0.75,
           "codecs": [
             {
               "codec_type": "audio",
@@ -668,7 +668,7 @@
       "url": "https://77cdn-global.phiztv.com/live/b8890c29-17a2-4f58-8c24-445b5ba83854/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750671+00:00"
+      "last_ok": "2027-01-01T19:48:15.335607+00:00"
     },
     "XeM61nxjmB": {
       "id": "XeM61nxjmB",
@@ -684,7 +684,7 @@
           "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.91,
+          "tempo_real_s": 0.8,
           "codecs": [
             {
               "codec_type": "audio",
@@ -741,7 +741,7 @@
       "url": "https://77cdn-global.phiztv.com/live/e82a3398-98be-4445-8c47-8f8ba19d3680/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750675+00:00"
+      "last_ok": "2027-01-01T19:48:15.335610+00:00"
     },
     "xdYkr7JpZD": {
       "id": "xdYkr7JpZD",
@@ -754,10 +754,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 240,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.71,
+          "tempo_real_s": 0.76,
           "codecs": [
             {
               "codec_type": "audio",
@@ -814,7 +814,7 @@
       "url": "https://77cdn-global.phiztv.com/live/159107ce-eaa5-4749-9e11-fafe3ec979cf/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750681+00:00"
+      "last_ok": "2027-01-01T19:48:15.335616+00:00"
     },
     "1gr6bMRpXz": {
       "id": "1gr6bMRpXz",
@@ -827,10 +827,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
           "status": "tocando",
-          "frames": 474,
+          "frames": 476,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 0.9,
+          "tempo_real_s": 0.95,
           "codecs": [
             {
               "codec_type": "audio",
@@ -887,7 +887,7 @@
       "url": "https://77cdn-global.phiztv.com/live/970006d4-5090-4011-b77c-d791ed994af4/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750678+00:00"
+      "last_ok": "2027-01-01T19:48:15.335613+00:00"
     },
     "xaZjMGGpVL": {
       "id": "xaZjMGGpVL",
@@ -903,7 +903,7 @@
           "frames": 472,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.1,
+          "tempo_real_s": 0.67,
           "codecs": [
             {
               "codec_type": "audio",
@@ -960,7 +960,7 @@
       "url": "https://77cdn-global.phiztv.com/live/f4473c9c-711c-4e86-93fe-59557abe8bfd/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750685+00:00"
+      "last_ok": "2027-01-01T19:48:15.335619+00:00"
     },
     "xQAkdxxkd8": {
       "id": "xQAkdxxkd8",
@@ -973,10 +973,10 @@
         {
           "url": "https://77cdn-global.phiztv.com/live/5571bdf0-250f-41b5-8a5d-7654745c5414/index.m3u8",
           "status": "tocando",
-          "frames": 239,
+          "frames": 225,
           "returncode": 0,
           "duracao_teste_s": 8,
-          "tempo_real_s": 1.16,
+          "tempo_real_s": 1.64,
           "codecs": [
             {
               "codec_type": "audio",
@@ -1039,15 +1039,15 @@
               "height": 1080
             }
           ],
-          "erro": ""
+          "erro": "264 @ 0x563a0dbd2880] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] no frame!\n[NULL @ 0x563a0e478b80] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] no frame!\n[NULL @ 0x563a0d306800] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] no frame!\n[NULL @ 0x563a0d8d7400] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] no frame!\n[NULL @ 0x563a0dea8380] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] no frame!\n[NULL @ 0x563a0e478b80] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] no frame!\n[NULL @ 0x563a0d306800] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] no frame!\n[NULL @ 0x563a0d8d7400] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] no frame!\n[NULL @ 0x563a0dea8380] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] no frame!\n[NULL @ 0x563a0e478b80] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] no frame!\n[NULL @ 0x563a0d306800] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] no frame!\n[NULL @ 0x563a0d8d7400] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] no frame!\n[NULL @ 0x563a0dea8380] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] no frame!\n[NULL @ 0x563a0e478b80] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] no frame!\n[NULL @ 0x563a0d306800] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] non-existing PPS 0 referenced\n[h264 @ 0x563a0d032340] no frame!\n[NULL @ 0x563a0d8d7400] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] non-existing PPS 0 referenced\n[h264 @ 0x563a0d602f40] no frame!\n[NULL @ 0x563a0dea8380] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] non-existing PPS 0 referenced\n[h264 @ 0x563a0dbd2880] no frame!\n[NULL @ 0x563a0e478b80] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] non-existing PPS 0 referenced\n[h264 @ 0x563a0e1a4700] no frame!\n"
         }
       ],
       "url": "https://77cdn-global.phiztv.com/live/5571bdf0-250f-41b5-8a5d-7654745c5414/index.m3u8",
       "status": "tocando",
       "failures": 0,
-      "last_ok": "2027-01-01T06:45:39.750624+00:00"
+      "last_ok": "2027-01-01T19:48:15.335563+00:00"
     }
   },
-  "last_run_id": "53102290845",
-  "updated_at": "2027-01-01T06:45:39.750687+00:00"
+  "last_run_id": "53190091093",
+  "updated_at": "2027-01-01T19:48:15.335621+00:00"
 }
