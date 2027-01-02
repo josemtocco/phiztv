@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2027-01-01T19:48:05.100166+00:00",
+  "coletado_em": "2027-01-02T06:01:19.497577+00:00",
   "channels": [
     {
       "id": "xQAkdxxkd8",
@@ -310,7 +310,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 74,
+        "subscribers": 75,
         "videos": 1
       },
       "isPremium": false,
@@ -673,7 +673,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 24,
+        "subscribers": 25,
         "videos": 1
       },
       "isPremium": false,
@@ -871,7 +871,7 @@
       "externalLinks": [],
       "status": 2,
       "metrics": {
-        "subscribers": 1989,
+        "subscribers": 1990,
         "videos": 131
       },
       "isPremium": false,
@@ -1555,6 +1555,70 @@
   ],
   "videos": [
     {
+      "id": "bN6LJKykGg",
+      "handle": "lance-na-tv-51",
+      "name": "Lance Na TV",
+      "description": {
+        "blocks": [
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "text": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja.",
+                "type": "text"
+              }
+            ],
+            "contentHTML": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja."
+          }
+        ]
+      },
+      "duration": "00:00:00",
+      "thumbnail": "https://assets.phiztv.com/api-assets/b5706327-0b8f-4cd7-bee2-a96fbb0c3cbc.jpg",
+      "link": "/watch/bN6LJKykGg",
+      "views": 0,
+      "channel": {
+        "id": "xQAkdxxkd8",
+        "name": "Lance Rural",
+        "handle": "lancerural8028",
+        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
+        "isPremium": false,
+        "adNetworkPropertyId": null,
+        "adsEnabled": true,
+        "payToViewConfig": {
+          "isLocked": false,
+          "payToViewProductId": null
+        }
+      },
+      "event": null,
+      "createdAt": "2026-12-17T13:46:08.02815",
+      "scheduledAt": "2027-01-01T21:15:07.807629",
+      "liveStartDate": "2027-01-01T21:15:07.807629",
+      "type": 1,
+      "isShort": false,
+      "status": 12,
+      "metrics": {
+        "likes": 0,
+        "dislikes": 0,
+        "subscribers": 0,
+        "views": 2,
+        "realtimeViewers": 0,
+        "comments": 0,
+        "messages": 0
+      },
+      "user": null,
+      "isPremium": false,
+      "payToViewConfig": {
+        "isLocked": false,
+        "payToViewProductId": null
+      },
+      "displayScore": 0,
+      "settings": {
+        "showViews": true,
+        "commentsEnabled": true
+      },
+      "videoExternalId": null
+    },
+    {
       "id": "X7kQEaOkxr",
       "handle": "lance-na-tv-50",
       "name": "Lance Na TV",
@@ -1600,7 +1664,7 @@
         "likes": 0,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 2,
+        "views": 3,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8144,7 +8208,7 @@
         "likes": 2,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 49,
+        "views": 50,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 0
@@ -8484,7 +8548,7 @@
         "likes": 192,
         "dislikes": 0,
         "subscribers": 14,
-        "views": 10815,
+        "views": 10816,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 1265
@@ -12257,10 +12321,10 @@
       "isShort": false,
       "status": 13,
       "metrics": {
-        "likes": 111,
+        "likes": 112,
         "dislikes": 0,
         "subscribers": 9,
-        "views": 4243,
+        "views": 4252,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 210
@@ -32695,7 +32759,7 @@
         "likes": 116,
         "dislikes": 0,
         "subscribers": 15,
-        "views": 3756,
+        "views": 3758,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 193
@@ -41079,7 +41143,7 @@
         "likes": 178,
         "dislikes": 1,
         "subscribers": 10,
-        "views": 8510,
+        "views": 8513,
         "realtimeViewers": 0,
         "comments": 1,
         "messages": 910
@@ -41322,7 +41386,7 @@
         "likes": 9,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 398,
+        "views": 399,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 44
@@ -49211,7 +49275,7 @@
         "likes": 256,
         "dislikes": 1,
         "subscribers": 11,
-        "views": 10334,
+        "views": 10335,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 887
@@ -75470,7 +75534,7 @@
         "likes": 37,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 842,
+        "views": 843,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 85
@@ -75534,7 +75598,7 @@
         "likes": 14,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 418,
+        "views": 419,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 25
@@ -75662,7 +75726,7 @@
         "likes": 6,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 73,
+        "views": 74,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 9
@@ -75726,7 +75790,7 @@
         "likes": 10,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 533,
+        "views": 534,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 16
@@ -75790,7 +75854,7 @@
         "likes": 11,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 113,
+        "views": 114,
         "realtimeViewers": 12,
         "comments": 0,
         "messages": 15
@@ -75918,7 +75982,7 @@
         "likes": 14,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 587,
+        "views": 588,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 35
@@ -75982,7 +76046,7 @@
         "likes": 20,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 800,
+        "views": 802,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 164
@@ -98003,8 +98067,8 @@
         "likes": 26,
         "dislikes": 0,
         "subscribers": 0,
-        "views": 1076,
-        "realtimeViewers": 1,
+        "views": 1077,
+        "realtimeViewers": 0,
         "comments": 0,
         "messages": 60
       },
@@ -98067,7 +98131,7 @@
         "likes": 34,
         "dislikes": 5,
         "subscribers": 0,
-        "views": 2392,
+        "views": 2393,
         "realtimeViewers": 0,
         "comments": 0,
         "messages": 115
@@ -98131,10 +98195,10 @@
         "likes": 12,
         "dislikes": 1,
         "subscribers": 0,
-        "views": 914,
+        "views": 915,
         "realtimeViewers": 0,
         "comments": 0,
-        "messages": 66
+        "messages": 67
       },
       "user": null,
       "isPremium": false,
@@ -113987,71 +114051,7 @@
         "dislikes": 0,
         "subscribers": 0,
         "views": 0,
-        "realtimeViewers": 0,
-        "comments": 0,
-        "messages": 0
-      },
-      "user": null,
-      "isPremium": false,
-      "payToViewConfig": {
-        "isLocked": false,
-        "payToViewProductId": null
-      },
-      "displayScore": 0,
-      "settings": {
-        "showViews": true,
-        "commentsEnabled": true
-      },
-      "videoExternalId": null
-    },
-    {
-      "id": "bN6LJKykGg",
-      "handle": "lance-na-tv-51",
-      "name": "Lance Na TV",
-      "description": {
-        "blocks": [
-          {
-            "type": "paragraph",
-            "content": [
-              {
-                "text": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja.",
-                "type": "text"
-              }
-            ],
-            "contentHTML": "A PhizTV é o aplicativo para acompanhar transmissões de leilões e os principais conteúdos da pecuária diretamente pelo celular. Com o app, você assiste a eventos ao vivo, confere lotes de gado, acompanha os lances em tempo real e fica por dentro das novidades e dos negócios do campo, onde quer que esteja."
-          }
-        ]
-      },
-      "duration": "00:00:00",
-      "thumbnail": "https://assets.phiztv.com/api-assets/b5706327-0b8f-4cd7-bee2-a96fbb0c3cbc.jpg",
-      "link": "/watch/bN6LJKykGg",
-      "views": 0,
-      "channel": {
-        "id": "xQAkdxxkd8",
-        "name": "Lance Rural",
-        "handle": "lancerural8028",
-        "image": "https://assets.phiztv.com/api-assets/7b42770c-a9c3-462a-bab7-ede990cba943.png",
-        "isPremium": false,
-        "adNetworkPropertyId": null,
-        "adsEnabled": true,
-        "payToViewConfig": {
-          "isLocked": false,
-          "payToViewProductId": null
-        }
-      },
-      "event": null,
-      "createdAt": "2026-12-17T13:46:08.02815",
-      "scheduledAt": "2027-01-01T21:15:00",
-      "liveStartDate": null,
-      "type": 1,
-      "isShort": false,
-      "status": 11,
-      "metrics": {
-        "likes": 0,
-        "dislikes": 0,
-        "subscribers": 0,
-        "views": 0,
-        "realtimeViewers": 0,
+        "realtimeViewers": 1,
         "comments": 0,
         "messages": 0
       },
@@ -115264,9 +115264,9 @@
       "endpoint": "videos/all",
       "filtro": {},
       "paginas_incluindo_final_vazia": 88,
-      "unicos": 1293,
+      "unicos": 1294,
       "totais_informados": [
-        1293
+        1294
       ]
     },
     {
@@ -115284,9 +115284,9 @@
         "channelId": "xQAkdxxkd8"
       },
       "paginas_incluindo_final_vazia": 9,
-      "unicos": 115,
+      "unicos": 116,
       "totais_informados": [
-        115
+        116
       ]
     },
     {
